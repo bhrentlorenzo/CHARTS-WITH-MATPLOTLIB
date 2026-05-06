@@ -1,0 +1,1001 @@
+Order_ID,Customer_Name,Product_Category,Payment_Method,Region,Order_Status,Member_Tier,Unit_Price,Quantity,Order_Date,Ship_Date,Total_Spent
+ORD-1000,Diana,Beauty,Crypto,South,Processing,Silver,494.98,1,2023-09-26,2023-04-02,494.98
+ORD-1001,Edward,Beauty,Debit Card,West,Shipped,Bronze,24.71,7,2023-08-14,2023-06-06,172.97
+ORD-1002,Charlie,Beauty,Crypto,South,Delivered,Bronze,227.82,4,2023-02-20,2023-05-09,911.28
+ORD-1003,Edward,Beauty,Debit Card,North,Delivered,Gold,257.26,2,2023-07-05,2023-03-24,514.52
+ORD-1004,Edward,Sports,PayPal,South,Cancelled,Silver,67.47,5,2023-02-03,2023-12-16,337.35
+ORD-1005,Bob,Sports,Credit Card,North,Processing,Silver,92.84,6,2023-10-18,2023-02-24,557.04
+ORD-1006,Charlie,Clothing,PayPal,East,Cancelled,Silver,182.38,9,2023-08-18,2023-08-08,1641.42
+ORD-1007,Charlie,Electronics,Credit Card,West,Cancelled,Bronze,383.22,4,2023-05-11,2023-06-29,1532.88
+ORD-1008,Charlie,Beauty,Credit Card,North,Shipped,Silver,258.47,2,2023-04-30,2023-12-28,516.94
+ORD-1009,Edward,Clothing,Credit Card,South,Shipped,Bronze,322.57,5,2023-11-22,2023-09-14,1612.85
+ORD-1010,Diana,Electronics,PayPal,West,Shipped,Silver,492.74,3,2023-09-04,2023-09-07,1478.22
+ORD-1011,Charlie,Home,Credit Card,East,Processing,Silver,386.32,2,2023-07-11,2023-08-19,772.64
+ORD-1012,Edward,Sports,PayPal,West,Shipped,Gold,222.84,1,2023-11-19,2023-04-20,222.84
+ORD-1013,Bob,Electronics,Crypto,North,Shipped,Silver,228.76,2,2023-07-29,2023-07-16,457.52
+ORD-1014,Diana,Home,Debit Card,East,Processing,Silver,313.2,6,2023-04-13,2023-11-16,1879.1999999999998
+ORD-1015,Bob,Electronics,Debit Card,South,Processing,Gold,336.03,8,2023-11-25,2023-11-02,2688.24
+ORD-1016,Diana,Sports,Credit Card,East,Delivered,Bronze,255.35,3,2023-05-13,2023-02-09,766.05
+ORD-1017,Edward,Sports,PayPal,East,Shipped,Bronze,325.98,9,2023-11-19,2023-07-27,2933.82
+ORD-1018,Alice,Clothing,Debit Card,Central,Shipped,Silver,21.53,9,2023-05-19,2023-09-28,193.77
+ORD-1019,Diana,Beauty,PayPal,East,Shipped,Bronze,220.52,2,2023-05-01,2023-09-29,441.04
+ORD-1020,Bob,Electronics,PayPal,East,Delivered,Silver,146.68,8,2023-04-04,2023-06-23,1173.44
+ORD-1021,Edward,Electronics,Credit Card,West,Shipped,Gold,73.3,5,2023-05-09,2023-02-12,366.5
+ORD-1022,Diana,Home,Debit Card,South,Delivered,Gold,58.78,4,2023-04-01,2023-05-23,235.12
+ORD-1023,Alice,Sports,Credit Card,West,Cancelled,Silver,305.56,5,2023-04-02,2023-10-23,1527.8
+ORD-1024,Alice,Electronics,Credit Card,West,Delivered,Gold,266.56,4,2023-03-04,2023-02-25,1066.24
+ORD-1025,Charlie,Sports,Debit Card,North,Cancelled,Gold,134.26,8,2023-01-29,2023-10-18,1074.08
+ORD-1026,Charlie,Electronics,Debit Card,West,Shipped,Silver,240.77,4,2023-07-29,2023-10-20,963.08
+ORD-1027,Bob,Clothing,Crypto,Central,Cancelled,Silver,251.19,6,2023-01-12,2023-05-25,1507.1399999999999
+ORD-1028,Diana,Beauty,Crypto,Central,Delivered,Gold,105.55,2,2023-11-29,2023-05-30,211.1
+ORD-1029,Diana,Electronics,PayPal,North,Processing,Bronze,329.53,5,2023-10-24,2023-11-14,1647.6499999999999
+ORD-1030,Charlie,Sports,Debit Card,South,Cancelled,Bronze,392.65,6,2023-05-10,2023-07-07,2355.8999999999996
+ORD-1031,Diana,Clothing,Crypto,South,Cancelled,Silver,397.82,5,2023-10-20,2023-06-05,1989.1
+ORD-1032,Diana,Electronics,PayPal,West,Shipped,Silver,305.21,2,2023-06-22,2023-07-24,610.42
+ORD-1033,Alice,Home,PayPal,West,Delivered,Bronze,260.7,7,2023-07-27,2023-05-12,1824.8999999999999
+ORD-1034,Charlie,Beauty,PayPal,West,Cancelled,Gold,39.89,4,2023-01-24,2023-10-18,159.56
+ORD-1035,Edward,Electronics,Crypto,South,Cancelled,Bronze,151.04,8,2023-04-09,2023-11-11,1208.32
+ORD-1036,Charlie,Clothing,Debit Card,East,Cancelled,Bronze,55.7,7,2023-12-22,2023-09-14,389.90000000000003
+ORD-1037,Edward,Home,Credit Card,Central,Cancelled,Bronze,482.27,7,2023-05-19,2023-09-27,3375.89
+ORD-1038,Alice,Clothing,PayPal,East,Processing,Bronze,76.19,9,2023-11-10,2023-07-11,685.71
+ORD-1039,Bob,Clothing,Crypto,East,Delivered,Silver,84.37,1,2023-06-23,2023-08-22,84.37
+ORD-1040,Diana,Home,Crypto,South,Shipped,Silver,445.89,6,2023-01-29,2023-10-02,2675.34
+ORD-1041,Alice,Clothing,Credit Card,East,Shipped,Gold,472.52,6,2023-05-23,2023-09-20,2835.12
+ORD-1042,Diana,Home,Credit Card,North,Processing,Gold,385.26,6,2023-11-12,2023-10-30,2311.56
+ORD-1043,Bob,Electronics,Crypto,West,Delivered,Gold,12.65,6,2023-12-17,2023-07-21,75.9
+ORD-1044,Bob,Home,Debit Card,North,Cancelled,Gold,10.66,7,2023-02-11,2023-11-23,74.62
+ORD-1045,Alice,Home,Credit Card,Central,Processing,Bronze,195.27,6,2023-10-26,2023-03-01,1171.6200000000001
+ORD-1046,Bob,Beauty,Crypto,West,Delivered,Silver,80.26,1,2023-07-27,2023-11-19,80.26
+ORD-1047,Edward,Home,Credit Card,East,Cancelled,Silver,19.01,3,2023-11-26,2023-07-26,57.03
+ORD-1048,Bob,Home,Debit Card,Central,Processing,Gold,237.39,2,2023-07-11,2023-10-02,474.78
+ORD-1049,Diana,Electronics,PayPal,West,Delivered,Gold,472.1,6,2023-06-09,2023-04-23,2832.6000000000004
+ORD-1050,Diana,Beauty,Credit Card,East,Shipped,Bronze,168.67,8,2023-03-05,2023-04-30,1349.36
+ORD-1051,Diana,Sports,Debit Card,North,Shipped,Bronze,333.96,3,2023-08-31,2023-04-06,1001.8799999999999
+ORD-1052,Diana,Electronics,Crypto,West,Delivered,Gold,329.6,8,2023-09-15,2023-05-22,2636.8
+ORD-1053,Edward,Electronics,Credit Card,East,Shipped,Silver,133.03,8,2023-06-01,2023-11-03,1064.24
+ORD-1054,Charlie,Sports,Credit Card,North,Delivered,Silver,328.71,5,2023-08-03,2023-03-02,1643.55
+ORD-1055,Alice,Home,Crypto,Central,Cancelled,Silver,114.04,8,2023-11-18,2023-02-23,912.32
+ORD-1056,Diana,Clothing,PayPal,Central,Delivered,Gold,69.78,6,2023-06-15,2023-03-16,418.68
+ORD-1057,Bob,Beauty,Crypto,Central,Cancelled,Silver,353.68,5,2023-01-31,2023-03-27,1768.4
+ORD-1058,Diana,Clothing,Credit Card,Central,Processing,Bronze,65.59,9,2023-08-20,2023-04-19,590.3100000000001
+ORD-1059,Bob,Sports,Crypto,South,Delivered,Bronze,498.49,7,2023-10-09,2023-04-02,3489.4300000000003
+ORD-1060,Bob,Electronics,Debit Card,West,Processing,Gold,99.89,8,2023-01-29,2023-01-06,799.12
+ORD-1061,Diana,Electronics,Crypto,West,Shipped,Bronze,301.13,1,2023-07-14,2023-12-30,301.13
+ORD-1062,Edward,Beauty,Credit Card,South,Cancelled,Gold,211.57,2,2023-11-30,2023-03-29,423.14
+ORD-1063,Bob,Electronics,Crypto,East,Delivered,Silver,71.93,8,2023-09-13,2023-02-16,575.44
+ORD-1064,Bob,Electronics,PayPal,East,Processing,Silver,23.64,9,2023-10-08,2023-06-07,212.76
+ORD-1065,Diana,Beauty,Crypto,Central,Cancelled,Silver,315.14,4,2023-10-31,2023-11-27,1260.56
+ORD-1066,Bob,Beauty,PayPal,North,Cancelled,Bronze,405.31,9,2023-11-17,2023-04-08,3647.79
+ORD-1067,Bob,Sports,Debit Card,East,Shipped,Gold,422.59,4,2023-11-19,2023-10-29,1690.36
+ORD-1068,Diana,Electronics,PayPal,North,Shipped,Silver,246.53,9,2023-12-12,2023-05-17,2218.77
+ORD-1069,Diana,Electronics,Crypto,West,Cancelled,Gold,390.95,7,2023-10-21,2023-03-10,2736.65
+ORD-1070,Alice,Sports,Credit Card,North,Cancelled,Silver,339.7,2,2023-03-28,2023-10-21,679.4
+ORD-1071,Edward,Home,PayPal,West,Delivered,Bronze,364.88,9,2023-05-29,2023-09-18,3283.92
+ORD-1072,Edward,Home,Debit Card,South,Cancelled,Bronze,251.37,4,2023-09-06,2023-08-05,1005.48
+ORD-1073,Bob,Home,PayPal,South,Delivered,Gold,320.37,8,2023-11-17,2023-06-01,2562.96
+ORD-1074,Edward,Sports,PayPal,Central,Cancelled,Bronze,404.71,7,2023-10-10,2023-03-06,2832.97
+ORD-1075,Bob,Electronics,PayPal,East,Shipped,Bronze,204.96,7,2023-12-28,2023-06-02,1434.72
+ORD-1076,Alice,Sports,Debit Card,Central,Delivered,Gold,404.93,8,2023-07-17,2023-04-02,3239.44
+ORD-1077,Diana,Sports,Crypto,West,Processing,Silver,300.09,1,2023-02-13,2023-11-24,300.09
+ORD-1078,Diana,Home,PayPal,Central,Shipped,Bronze,91.29,5,2023-12-22,2023-10-09,456.45000000000005
+ORD-1079,Diana,Clothing,PayPal,North,Delivered,Gold,22.1,2,2023-01-28,2023-03-27,44.2
+ORD-1080,Edward,Electronics,Credit Card,West,Delivered,Bronze,187.75,2,2023-01-17,2023-05-13,375.5
+ORD-1081,Alice,Home,Debit Card,South,Processing,Bronze,277.88,1,2023-05-07,2023-10-17,277.88
+ORD-1082,Edward,Clothing,PayPal,East,Delivered,Bronze,421.51,5,2023-06-17,2023-12-23,2107.55
+ORD-1083,Edward,Clothing,Debit Card,West,Cancelled,Bronze,72.47,2,2023-09-01,2023-10-11,144.94
+ORD-1084,Alice,Beauty,PayPal,West,Processing,Gold,402.1,4,2023-03-17,2023-10-01,1608.4
+ORD-1085,Alice,Electronics,Crypto,North,Shipped,Gold,432.87,3,2023-08-19,2023-10-23,1298.6100000000001
+ORD-1086,Alice,Clothing,Crypto,East,Shipped,Gold,83.84,3,2023-07-23,2023-07-26,251.52
+ORD-1087,Alice,Home,PayPal,South,Cancelled,Bronze,427.28,2,2023-09-05,2023-01-28,854.56
+ORD-1088,Diana,Beauty,Crypto,West,Shipped,Bronze,495.81,6,2023-10-29,2023-12-21,2974.86
+ORD-1089,Charlie,Electronics,PayPal,West,Delivered,Bronze,366.15,2,2023-08-02,2023-11-11,732.3
+ORD-1090,Charlie,Sports,Crypto,North,Delivered,Gold,394.54,8,2023-08-03,2023-07-31,3156.32
+ORD-1091,Alice,Home,Credit Card,Central,Cancelled,Bronze,497.26,8,2023-06-07,2023-10-11,3978.08
+ORD-1092,Charlie,Clothing,Credit Card,South,Shipped,Silver,306.69,5,2023-03-10,2023-07-28,1533.45
+ORD-1093,Charlie,Clothing,Credit Card,East,Shipped,Bronze,160.86,7,2023-03-26,2023-06-05,1126.02
+ORD-1094,Alice,Home,Debit Card,West,Cancelled,Silver,420.39,4,2023-09-24,2023-01-30,1681.56
+ORD-1095,Charlie,Clothing,Debit Card,West,Processing,Bronze,311.1,1,2023-03-10,2023-07-17,311.1
+ORD-1096,Edward,Beauty,Credit Card,South,Shipped,Gold,294.79,2,2023-04-09,2023-12-06,589.58
+ORD-1097,Bob,Electronics,Debit Card,Central,Processing,Bronze,134.28,4,2023-12-13,2023-08-30,537.12
+ORD-1098,Bob,Beauty,Crypto,West,Shipped,Silver,380.6,1,2023-08-04,2023-11-21,380.6
+ORD-1099,Alice,Clothing,PayPal,South,Shipped,Silver,50.02,8,2023-06-10,2023-03-20,400.16
+ORD-1100,Diana,Sports,PayPal,North,Shipped,Bronze,462.9,9,2023-04-04,2023-06-16,4166.099999999999
+ORD-1101,Alice,Electronics,PayPal,Central,Shipped,Silver,169.65,4,2023-06-23,2023-10-30,678.6
+ORD-1102,Diana,Electronics,Credit Card,East,Delivered,Silver,72.61,3,2023-06-14,2023-02-02,217.82999999999998
+ORD-1103,Bob,Home,Debit Card,West,Processing,Gold,226.76,2,2023-04-25,2023-06-18,453.52
+ORD-1104,Alice,Home,Crypto,South,Processing,Bronze,30.81,5,2023-08-08,2023-12-07,154.04999999999998
+ORD-1105,Edward,Sports,Crypto,North,Shipped,Bronze,345.47,3,2023-01-31,2023-07-09,1036.41
+ORD-1106,Charlie,Electronics,Credit Card,East,Shipped,Bronze,452.33,7,2023-01-11,2023-02-27,3166.31
+ORD-1107,Diana,Sports,Crypto,South,Processing,Silver,420.26,6,2023-12-09,2023-10-26,2521.56
+ORD-1108,Charlie,Home,Crypto,South,Delivered,Bronze,72.41,1,2023-05-10,2023-02-15,72.41
+ORD-1109,Charlie,Home,Crypto,East,Cancelled,Bronze,71.87,8,2023-04-15,2023-10-16,574.96
+ORD-1110,Alice,Electronics,Crypto,North,Cancelled,Gold,408.58,2,2023-01-27,2023-05-22,817.16
+ORD-1111,Charlie,Beauty,Debit Card,North,Processing,Gold,462.88,5,2023-08-15,2023-07-10,2314.4
+ORD-1112,Edward,Clothing,Crypto,Central,Shipped,Gold,235.73,9,2023-01-02,2023-07-27,2121.5699999999997
+ORD-1113,Charlie,Home,PayPal,West,Shipped,Silver,254.5,8,2023-12-25,2023-02-15,2036.0
+ORD-1114,Alice,Home,Credit Card,East,Delivered,Bronze,165.95,2,2023-04-11,2023-12-20,331.9
+ORD-1115,Edward,Beauty,Debit Card,East,Cancelled,Gold,448.19,9,2023-01-21,2023-10-19,4033.71
+ORD-1116,Bob,Beauty,Crypto,East,Delivered,Gold,326.0,5,2023-02-27,2023-01-30,1630.0
+ORD-1117,Charlie,Sports,Debit Card,North,Cancelled,Gold,151.24,6,2023-06-29,2023-03-01,907.44
+ORD-1118,Alice,Sports,Crypto,West,Processing,Bronze,156.4,3,2023-12-07,2023-09-14,469.20000000000005
+ORD-1119,Bob,Clothing,PayPal,Central,Cancelled,Bronze,446.69,3,2023-12-15,2023-05-06,1340.07
+ORD-1120,Bob,Clothing,Credit Card,South,Delivered,Bronze,16.68,8,2023-01-20,2023-04-20,133.44
+ORD-1121,Diana,Electronics,Crypto,South,Delivered,Silver,168.14,2,2023-09-12,2023-05-14,336.28
+ORD-1122,Edward,Sports,Crypto,East,Delivered,Silver,281.63,2,2023-11-13,2023-12-07,563.26
+ORD-1123,Charlie,Home,Crypto,West,Processing,Gold,82.63,5,2023-02-07,2023-06-11,413.15
+ORD-1124,Alice,Sports,Crypto,North,Cancelled,Bronze,55.13,6,2023-05-28,2023-08-23,330.78000000000003
+ORD-1125,Diana,Home,Credit Card,West,Cancelled,Gold,409.49,2,2023-01-25,2023-11-08,818.98
+ORD-1126,Edward,Beauty,Credit Card,West,Delivered,Bronze,448.26,5,2023-05-01,2023-04-05,2241.3
+ORD-1127,Diana,Sports,PayPal,North,Cancelled,Bronze,413.57,7,2023-01-26,2023-01-26,2894.99
+ORD-1128,Edward,Beauty,Credit Card,East,Shipped,Bronze,450.41,8,2023-06-18,2023-10-21,3603.28
+ORD-1129,Edward,Clothing,Crypto,West,Shipped,Silver,281.02,7,2023-11-19,2023-04-24,1967.1399999999999
+ORD-1130,Charlie,Clothing,PayPal,South,Shipped,Silver,408.01,8,2023-08-13,2023-02-22,3264.08
+ORD-1131,Edward,Electronics,PayPal,North,Cancelled,Bronze,198.18,9,2023-01-01,2023-05-13,1783.6200000000001
+ORD-1132,Diana,Sports,PayPal,Central,Processing,Gold,336.47,5,2023-11-03,2023-03-18,1682.3500000000001
+ORD-1133,Edward,Beauty,Crypto,East,Processing,Bronze,494.53,5,2023-09-18,2023-12-10,2472.6499999999996
+ORD-1134,Charlie,Home,Debit Card,North,Processing,Bronze,120.61,4,2023-01-13,2023-02-26,482.44
+ORD-1135,Charlie,Clothing,Crypto,Central,Processing,Gold,201.05,9,2023-02-17,2023-12-26,1809.45
+ORD-1136,Diana,Clothing,Credit Card,Central,Shipped,Bronze,245.22,5,2023-11-09,2023-06-21,1226.1
+ORD-1137,Bob,Home,Credit Card,West,Shipped,Gold,77.63,2,2023-10-18,2023-02-18,155.26
+ORD-1138,Bob,Beauty,Crypto,West,Delivered,Silver,49.71,8,2023-11-28,2023-04-19,397.68
+ORD-1139,Edward,Beauty,Crypto,West,Cancelled,Silver,416.56,7,2023-04-04,2023-06-03,2915.92
+ORD-1140,Alice,Sports,PayPal,North,Cancelled,Gold,488.63,8,2023-09-18,2023-05-30,3909.04
+ORD-1141,Edward,Sports,Crypto,North,Processing,Silver,208.32,3,2023-10-05,2023-07-27,624.96
+ORD-1142,Diana,Electronics,PayPal,East,Shipped,Silver,52.95,4,2023-12-25,2024-01-01,211.8
+ORD-1143,Diana,Clothing,Credit Card,West,Processing,Gold,42.25,5,2023-07-24,2023-10-30,211.25
+ORD-1144,Diana,Sports,PayPal,Central,Delivered,Silver,446.75,6,2023-07-04,2023-06-20,2680.5
+ORD-1145,Diana,Beauty,Crypto,South,Cancelled,Bronze,237.27,1,2023-06-24,2023-07-24,237.27
+ORD-1146,Diana,Home,Credit Card,East,Cancelled,Bronze,166.81,4,2023-11-05,2023-05-18,667.24
+ORD-1147,Charlie,Beauty,Debit Card,North,Processing,Gold,243.47,5,2023-03-10,2023-08-03,1217.35
+ORD-1148,Bob,Clothing,PayPal,East,Delivered,Silver,165.97,7,2023-04-14,2023-02-21,1161.79
+ORD-1149,Diana,Beauty,Credit Card,East,Cancelled,Bronze,249.63,5,2023-09-03,2023-05-10,1248.15
+ORD-1150,Alice,Electronics,PayPal,East,Delivered,Bronze,431.18,1,2023-06-10,2023-08-31,431.18
+ORD-1151,Alice,Clothing,Credit Card,East,Delivered,Silver,300.23,7,2023-07-19,2023-01-11,2101.61
+ORD-1152,Alice,Home,Credit Card,South,Processing,Silver,350.38,8,2023-08-04,2023-10-03,2803.04
+ORD-1153,Alice,Electronics,PayPal,West,Shipped,Bronze,188.69,7,2023-07-31,2023-02-10,1320.83
+ORD-1154,Charlie,Clothing,Debit Card,Central,Processing,Bronze,371.87,4,2023-01-16,2023-08-03,1487.48
+ORD-1155,Alice,Home,Credit Card,East,Shipped,Gold,336.64,8,2023-11-28,2023-06-18,2693.12
+ORD-1156,Diana,Electronics,Credit Card,East,Delivered,Gold,68.59,5,2023-07-24,2023-05-09,342.95000000000005
+ORD-1157,Edward,Electronics,Credit Card,East,Shipped,Bronze,290.59,9,2023-12-31,2023-12-07,2615.31
+ORD-1158,Alice,Clothing,Debit Card,West,Delivered,Gold,135.8,5,2023-02-08,2023-07-15,679.0
+ORD-1159,Charlie,Sports,Debit Card,North,Cancelled,Bronze,404.01,1,2023-03-30,2023-08-10,404.01
+ORD-1160,Charlie,Electronics,Crypto,North,Cancelled,Bronze,218.71,9,2023-09-13,2023-08-06,1968.39
+ORD-1161,Alice,Electronics,PayPal,South,Cancelled,Gold,497.4,5,2023-09-11,2023-03-07,2487.0
+ORD-1162,Edward,Home,Debit Card,North,Processing,Gold,55.33,6,2023-08-04,2023-11-28,331.98
+ORD-1163,Alice,Beauty,PayPal,East,Processing,Silver,392.37,4,2023-10-30,2023-06-14,1569.48
+ORD-1164,Charlie,Clothing,Crypto,East,Delivered,Silver,340.11,6,2023-06-21,2023-03-11,2040.66
+ORD-1165,Bob,Clothing,PayPal,East,Cancelled,Silver,386.07,8,2023-05-17,2023-10-17,3088.56
+ORD-1166,Diana,Sports,Debit Card,South,Processing,Bronze,160.69,3,2023-06-27,2023-08-31,482.07
+ORD-1167,Charlie,Sports,PayPal,East,Cancelled,Gold,251.11,5,2023-03-18,2023-01-24,1255.5500000000002
+ORD-1168,Alice,Clothing,Debit Card,North,Processing,Bronze,400.29,2,2023-07-07,2023-07-11,800.58
+ORD-1169,Diana,Sports,PayPal,West,Shipped,Gold,123.95,2,2023-01-15,2023-03-27,247.9
+ORD-1170,Alice,Home,Debit Card,West,Shipped,Bronze,120.76,7,2023-10-19,2024-01-02,845.32
+ORD-1171,Alice,Clothing,Debit Card,Central,Cancelled,Silver,280.01,6,2023-11-15,2023-07-25,1680.06
+ORD-1172,Bob,Sports,PayPal,North,Delivered,Silver,266.55,4,2023-11-21,2023-05-16,1066.2
+ORD-1173,Diana,Clothing,Crypto,East,Processing,Silver,148.31,5,2023-08-02,2023-02-10,741.55
+ORD-1174,Diana,Beauty,Credit Card,West,Processing,Bronze,156.06,1,2023-07-27,2023-05-16,156.06
+ORD-1175,Bob,Electronics,Crypto,North,Shipped,Gold,146.14,7,2023-06-18,2023-03-22,1022.9799999999999
+ORD-1176,Charlie,Clothing,PayPal,West,Shipped,Gold,388.04,8,2023-11-26,2023-04-03,3104.32
+ORD-1177,Alice,Electronics,Crypto,East,Delivered,Silver,329.43,9,2023-10-07,2023-09-14,2964.87
+ORD-1178,Edward,Sports,Debit Card,West,Delivered,Silver,417.88,8,2023-11-01,2023-12-14,3343.04
+ORD-1179,Alice,Electronics,Credit Card,Central,Delivered,Silver,487.98,5,2023-05-26,2023-07-17,2439.9
+ORD-1180,Alice,Clothing,PayPal,Central,Cancelled,Silver,242.34,3,2023-09-20,2023-06-29,727.02
+ORD-1181,Charlie,Beauty,PayPal,West,Shipped,Gold,42.68,9,2023-01-04,2023-02-06,384.12
+ORD-1182,Alice,Sports,PayPal,North,Cancelled,Bronze,33.57,6,2023-03-31,2023-03-03,201.42000000000002
+ORD-1183,Bob,Clothing,Credit Card,North,Shipped,Bronze,154.88,5,2023-03-01,2023-07-24,774.4
+ORD-1184,Bob,Sports,Debit Card,North,Shipped,Bronze,466.95,3,2023-11-07,2023-02-01,1400.85
+ORD-1185,Diana,Home,PayPal,West,Processing,Bronze,266.37,6,2023-01-16,2023-02-08,1598.22
+ORD-1186,Edward,Electronics,Crypto,North,Shipped,Silver,143.18,3,2023-08-15,2023-05-09,429.54
+ORD-1187,Alice,Home,PayPal,East,Shipped,Silver,205.59,6,2023-01-29,2023-11-21,1233.54
+ORD-1188,Alice,Clothing,PayPal,Central,Cancelled,Silver,303.31,4,2023-05-31,2023-02-15,1213.24
+ORD-1189,Charlie,Beauty,PayPal,East,Shipped,Bronze,329.95,2,2023-09-02,2023-03-30,659.9
+ORD-1190,Bob,Sports,PayPal,North,Cancelled,Silver,85.42,8,2023-09-27,2023-07-11,683.36
+ORD-1191,Edward,Electronics,Debit Card,East,Delivered,Silver,488.75,4,2023-03-20,2023-04-25,1955.0
+ORD-1192,Diana,Sports,Crypto,North,Shipped,Gold,276.94,9,2023-10-16,2023-10-02,2492.46
+ORD-1193,Bob,Clothing,Debit Card,West,Shipped,Gold,76.49,7,2023-06-02,2023-11-25,535.43
+ORD-1194,Diana,Sports,Crypto,East,Cancelled,Silver,447.88,2,2023-10-04,2023-04-19,895.76
+ORD-1195,Charlie,Electronics,PayPal,West,Delivered,Gold,46.57,4,2023-10-06,2023-11-20,186.28
+ORD-1196,Charlie,Clothing,Credit Card,West,Processing,Gold,454.79,5,2023-02-26,2023-02-14,2273.9500000000003
+ORD-1197,Alice,Sports,Debit Card,South,Delivered,Silver,498.32,3,2023-07-05,2023-08-07,1494.96
+ORD-1198,Edward,Beauty,Credit Card,North,Cancelled,Silver,353.21,9,2023-04-03,2023-03-16,3178.89
+ORD-1199,Diana,Clothing,Debit Card,Central,Delivered,Silver,387.52,5,2023-10-03,2023-03-01,1937.6
+ORD-1200,Bob,Clothing,PayPal,North,Cancelled,Silver,175.28,2,2023-06-07,2023-08-28,350.56
+ORD-1201,Charlie,Beauty,Debit Card,Central,Cancelled,Bronze,471.37,3,2023-10-02,2023-10-12,1414.1100000000001
+ORD-1202,Alice,Home,PayPal,North,Processing,Bronze,269.56,9,2023-06-30,2023-04-19,2426.04
+ORD-1203,Alice,Electronics,Debit Card,West,Shipped,Silver,368.87,7,2023-12-25,2023-06-15,2582.09
+ORD-1204,Diana,Home,PayPal,East,Cancelled,Gold,462.81,2,2023-03-18,2023-07-14,925.62
+ORD-1205,Charlie,Sports,PayPal,East,Cancelled,Silver,487.84,9,2023-05-31,2023-01-13,4390.5599999999995
+ORD-1206,Edward,Beauty,Crypto,South,Processing,Silver,418.27,4,2023-08-26,2023-03-05,1673.08
+ORD-1207,Charlie,Home,PayPal,Central,Cancelled,Gold,158.48,9,2023-10-16,2023-11-05,1426.32
+ORD-1208,Diana,Clothing,Crypto,Central,Shipped,Bronze,483.61,2,2023-08-19,2023-08-17,967.22
+ORD-1209,Diana,Sports,PayPal,Central,Processing,Silver,317.78,4,2023-01-18,2023-11-07,1271.12
+ORD-1210,Charlie,Sports,Credit Card,West,Shipped,Silver,466.01,5,2023-03-14,2023-07-11,2330.05
+ORD-1211,Diana,Home,PayPal,Central,Shipped,Bronze,341.29,2,2023-07-08,2023-03-15,682.58
+ORD-1212,Charlie,Home,Credit Card,East,Processing,Bronze,160.55,1,2023-01-17,2023-10-24,160.55
+ORD-1213,Bob,Beauty,Credit Card,West,Cancelled,Gold,191.31,7,2023-01-19,2023-10-18,1339.17
+ORD-1214,Charlie,Electronics,PayPal,North,Shipped,Bronze,279.73,1,2023-08-07,2023-06-22,279.73
+ORD-1215,Charlie,Home,Credit Card,Central,Shipped,Bronze,397.11,8,2023-11-22,2023-03-07,3176.88
+ORD-1216,Diana,Home,Crypto,Central,Shipped,Bronze,165.81,3,2023-04-30,2023-12-19,497.43
+ORD-1217,Diana,Clothing,Debit Card,North,Shipped,Gold,294.07,6,2023-04-11,2023-01-18,1764.42
+ORD-1218,Alice,Sports,PayPal,Central,Processing,Bronze,179.36,7,2023-02-03,2023-06-17,1255.52
+ORD-1219,Alice,Electronics,Credit Card,North,Processing,Bronze,409.73,1,2023-03-25,2023-09-06,409.73
+ORD-1220,Bob,Clothing,PayPal,West,Delivered,Gold,238.7,6,2023-07-15,2023-12-05,1432.1999999999998
+ORD-1221,Alice,Beauty,Crypto,East,Delivered,Bronze,47.59,7,2023-11-26,2023-01-12,333.13
+ORD-1222,Charlie,Beauty,PayPal,North,Shipped,Bronze,91.37,6,2023-07-21,2023-06-07,548.22
+ORD-1223,Diana,Home,PayPal,South,Cancelled,Gold,39.94,4,2023-12-10,2023-02-09,159.76
+ORD-1224,Alice,Home,Credit Card,North,Shipped,Silver,254.66,1,2023-12-07,2023-02-21,254.66
+ORD-1225,Alice,Beauty,Crypto,Central,Cancelled,Gold,62.11,9,2023-01-11,2023-03-30,558.99
+ORD-1226,Bob,Home,Debit Card,West,Shipped,Bronze,65.93,4,2023-12-13,2023-02-01,263.72
+ORD-1227,Bob,Electronics,Debit Card,West,Delivered,Bronze,471.11,7,2023-08-06,2023-07-19,3297.77
+ORD-1228,Charlie,Home,Credit Card,North,Delivered,Bronze,437.6,7,2023-09-10,2023-07-31,3063.2000000000003
+ORD-1229,Diana,Sports,PayPal,East,Cancelled,Gold,231.52,2,2023-08-10,2023-07-27,463.04
+ORD-1230,Bob,Home,Credit Card,South,Shipped,Bronze,493.04,1,2023-03-21,2023-11-07,493.04
+ORD-1231,Alice,Clothing,Credit Card,West,Cancelled,Bronze,10.09,8,2023-01-07,2023-04-18,80.72
+ORD-1232,Diana,Electronics,Credit Card,Central,Delivered,Gold,310.85,8,2023-09-29,2023-08-22,2486.8
+ORD-1233,Diana,Clothing,PayPal,Central,Shipped,Silver,312.05,7,2023-08-15,2023-04-15,2184.35
+ORD-1234,Alice,Clothing,Crypto,East,Shipped,Silver,234.15,8,2023-01-16,2023-02-02,1873.2
+ORD-1235,Bob,Sports,Credit Card,West,Cancelled,Bronze,204.5,3,2023-01-12,2023-05-11,613.5
+ORD-1236,Alice,Electronics,PayPal,North,Processing,Gold,233.14,2,2023-10-18,2023-12-08,466.28
+ORD-1237,Diana,Electronics,Crypto,Central,Cancelled,Bronze,213.33,7,2023-08-29,2023-01-14,1493.3100000000002
+ORD-1238,Edward,Electronics,Credit Card,East,Delivered,Gold,367.94,8,2023-01-21,2023-04-20,2943.52
+ORD-1239,Edward,Electronics,Debit Card,West,Delivered,Gold,76.32,1,2023-06-27,2023-06-20,76.32
+ORD-1240,Charlie,Electronics,Crypto,West,Delivered,Silver,106.84,9,2023-08-16,2023-09-18,961.5600000000001
+ORD-1241,Alice,Sports,Credit Card,West,Delivered,Silver,98.45,4,2023-09-30,2023-10-26,393.8
+ORD-1242,Alice,Home,Crypto,West,Delivered,Gold,138.61,4,2023-10-15,2023-10-08,554.44
+ORD-1243,Charlie,Clothing,Crypto,West,Processing,Bronze,267.38,3,2023-10-24,2023-03-10,802.14
+ORD-1244,Charlie,Electronics,Crypto,Central,Shipped,Silver,64.49,6,2023-05-14,2023-10-02,386.93999999999994
+ORD-1245,Charlie,Home,Crypto,East,Cancelled,Bronze,435.4,1,2023-10-10,2023-07-11,435.4
+ORD-1246,Diana,Home,Crypto,West,Cancelled,Silver,155.71,6,2023-06-02,2023-11-17,934.26
+ORD-1247,Alice,Clothing,Crypto,South,Delivered,Silver,89.64,2,2023-03-07,2023-05-22,179.28
+ORD-1248,Diana,Sports,Credit Card,South,Cancelled,Bronze,341.05,9,2023-05-17,2023-12-13,3069.4500000000003
+ORD-1249,Charlie,Beauty,Debit Card,East,Delivered,Silver,28.66,2,2023-04-02,2023-04-19,57.32
+ORD-1250,Alice,Beauty,PayPal,North,Processing,Silver,313.78,7,2023-11-13,2023-02-07,2196.46
+ORD-1251,Diana,Home,Crypto,North,Processing,Bronze,352.12,1,2023-09-16,2023-04-24,352.12
+ORD-1252,Diana,Clothing,PayPal,North,Shipped,Silver,115.31,7,2023-04-13,2023-02-06,807.1700000000001
+ORD-1253,Charlie,Beauty,Credit Card,South,Processing,Silver,30.56,5,2023-02-24,2023-12-24,152.79999999999998
+ORD-1254,Alice,Home,Crypto,North,Processing,Silver,188.19,8,2023-09-14,2023-08-23,1505.52
+ORD-1255,Charlie,Sports,Debit Card,Central,Shipped,Bronze,58.31,4,2023-04-11,2023-11-17,233.24
+ORD-1256,Alice,Beauty,PayPal,West,Cancelled,Gold,67.07,7,2023-07-17,2023-09-27,469.48999999999995
+ORD-1257,Edward,Home,Crypto,South,Delivered,Bronze,134.59,6,2023-10-28,2023-07-05,807.54
+ORD-1258,Bob,Home,Credit Card,East,Delivered,Gold,154.78,5,2023-08-14,2023-12-10,773.9
+ORD-1259,Bob,Electronics,Debit Card,East,Cancelled,Silver,269.69,4,2023-08-25,2023-03-10,1078.76
+ORD-1260,Bob,Sports,PayPal,West,Shipped,Gold,342.41,7,2023-01-26,2023-12-03,2396.8700000000003
+ORD-1261,Charlie,Electronics,PayPal,South,Cancelled,Bronze,300.46,5,2023-05-01,2023-01-05,1502.3
+ORD-1262,Edward,Clothing,Crypto,North,Processing,Bronze,82.7,5,2023-07-01,2023-05-17,413.5
+ORD-1263,Alice,Electronics,Debit Card,North,Shipped,Silver,94.32,1,2023-07-18,2023-03-25,94.32
+ORD-1264,Diana,Electronics,Debit Card,Central,Shipped,Gold,440.6,2,2023-10-29,2023-10-02,881.2
+ORD-1265,Alice,Beauty,Debit Card,Central,Shipped,Silver,283.59,5,2023-09-12,2023-09-02,1417.9499999999998
+ORD-1266,Diana,Home,Debit Card,North,Delivered,Silver,436.27,3,2023-05-02,2023-02-01,1308.81
+ORD-1267,Alice,Sports,Credit Card,East,Cancelled,Bronze,192.06,2,2023-01-31,2023-08-15,384.12
+ORD-1268,Edward,Electronics,Debit Card,East,Shipped,Gold,311.06,4,2023-11-11,2023-01-27,1244.24
+ORD-1269,Diana,Sports,PayPal,Central,Shipped,Gold,266.6,4,2023-10-12,2023-04-23,1066.4
+ORD-1270,Charlie,Electronics,PayPal,West,Shipped,Gold,166.37,4,2023-04-16,2023-04-21,665.48
+ORD-1271,Alice,Clothing,Credit Card,North,Cancelled,Gold,240.26,4,2023-08-12,2023-05-29,961.04
+ORD-1272,Alice,Electronics,PayPal,Central,Delivered,Silver,256.22,3,2023-09-30,2023-12-24,768.6600000000001
+ORD-1273,Diana,Beauty,PayPal,Central,Processing,Silver,108.38,7,2023-08-20,2023-05-23,758.66
+ORD-1274,Charlie,Home,Debit Card,North,Delivered,Bronze,164.36,9,2023-09-13,2023-10-15,1479.2400000000002
+ORD-1275,Charlie,Clothing,PayPal,North,Shipped,Silver,397.79,5,2023-01-24,2023-10-29,1988.95
+ORD-1276,Edward,Electronics,Credit Card,East,Delivered,Silver,458.74,4,2023-04-19,2023-04-13,1834.96
+ORD-1277,Charlie,Sports,Debit Card,West,Delivered,Bronze,186.3,2,2023-07-10,2023-11-17,372.6
+ORD-1278,Charlie,Clothing,Crypto,West,Processing,Bronze,160.42,2,2023-12-13,2023-05-07,320.84
+ORD-1279,Charlie,Clothing,Debit Card,North,Cancelled,Bronze,105.65,5,2023-01-25,2023-11-20,528.25
+ORD-1280,Bob,Electronics,Credit Card,South,Cancelled,Silver,342.46,7,2023-07-06,2023-10-18,2397.22
+ORD-1281,Edward,Clothing,Debit Card,Central,Delivered,Silver,168.32,9,2023-10-15,2023-03-26,1514.8799999999999
+ORD-1282,Alice,Sports,Debit Card,Central,Delivered,Bronze,494.0,7,2023-04-26,2023-01-14,3458.0
+ORD-1283,Diana,Clothing,Credit Card,North,Cancelled,Bronze,169.59,5,2023-12-04,2023-01-12,847.95
+ORD-1284,Alice,Sports,Debit Card,South,Cancelled,Bronze,203.13,6,2023-02-06,2023-07-28,1218.78
+ORD-1285,Edward,Electronics,Credit Card,East,Processing,Silver,305.63,3,2023-10-09,2023-11-15,916.89
+ORD-1286,Diana,Home,Credit Card,North,Shipped,Silver,402.83,5,2023-05-17,2023-07-20,2014.1499999999999
+ORD-1287,Edward,Clothing,Crypto,North,Delivered,Gold,240.06,8,2023-08-15,2023-07-21,1920.48
+ORD-1288,Charlie,Home,PayPal,Central,Cancelled,Silver,217.1,1,2023-11-16,2023-02-03,217.1
+ORD-1289,Diana,Sports,PayPal,North,Delivered,Silver,497.86,1,2023-11-24,2023-01-24,497.86
+ORD-1290,Charlie,Clothing,Debit Card,North,Delivered,Silver,15.14,7,2023-07-01,2023-02-21,105.98
+ORD-1291,Alice,Beauty,Debit Card,North,Cancelled,Bronze,448.58,5,2023-12-28,2023-05-14,2242.9
+ORD-1292,Alice,Home,Crypto,Central,Processing,Silver,83.08,5,2023-03-27,2023-10-24,415.4
+ORD-1293,Diana,Clothing,Crypto,East,Delivered,Bronze,395.1,1,2023-02-22,2023-05-16,395.1
+ORD-1294,Diana,Home,Crypto,East,Processing,Gold,312.79,9,2023-12-14,2023-12-26,2815.11
+ORD-1295,Edward,Clothing,Credit Card,North,Cancelled,Gold,177.51,1,2023-12-21,2023-02-27,177.51
+ORD-1296,Edward,Electronics,Crypto,Central,Shipped,Bronze,438.2,5,2023-08-23,2023-10-12,2191.0
+ORD-1297,Charlie,Home,Crypto,East,Shipped,Bronze,16.32,9,2023-09-24,2023-09-26,146.88
+ORD-1298,Diana,Beauty,Debit Card,East,Delivered,Bronze,121.08,4,2023-10-14,2023-08-07,484.32
+ORD-1299,Alice,Beauty,Crypto,East,Cancelled,Silver,287.78,8,2023-04-10,2023-10-21,2302.24
+ORD-1300,Edward,Sports,Credit Card,Central,Processing,Gold,182.26,6,2023-03-28,2023-02-16,1093.56
+ORD-1301,Edward,Clothing,Credit Card,Central,Delivered,Bronze,309.08,3,2023-01-15,2023-03-19,927.24
+ORD-1302,Alice,Home,Debit Card,North,Cancelled,Silver,21.81,4,2023-04-11,2023-12-20,87.24
+ORD-1303,Edward,Sports,Crypto,West,Cancelled,Gold,67.06,2,2023-06-14,2023-10-09,134.12
+ORD-1304,Charlie,Home,Crypto,East,Processing,Silver,72.28,1,2023-01-29,2023-11-26,72.28
+ORD-1305,Diana,Clothing,Credit Card,West,Delivered,Gold,102.75,8,2023-04-24,2023-09-03,822.0
+ORD-1306,Alice,Beauty,Crypto,Central,Cancelled,Silver,235.07,1,2023-04-17,2023-05-14,235.07
+ORD-1307,Diana,Electronics,Crypto,Central,Cancelled,Gold,378.54,1,2023-12-30,2023-12-20,378.54
+ORD-1308,Edward,Beauty,Crypto,Central,Cancelled,Gold,453.71,4,2023-05-10,2023-07-17,1814.84
+ORD-1309,Edward,Sports,PayPal,West,Processing,Silver,419.33,6,2023-03-25,2023-02-05,2515.98
+ORD-1310,Alice,Electronics,Debit Card,Central,Delivered,Bronze,106.48,9,2023-09-28,2023-04-20,958.32
+ORD-1311,Charlie,Sports,PayPal,North,Delivered,Gold,226.16,1,2023-09-01,2023-07-27,226.16
+ORD-1312,Bob,Clothing,Debit Card,Central,Delivered,Bronze,107.71,7,2023-08-02,2023-01-05,753.9699999999999
+ORD-1313,Alice,Electronics,Credit Card,South,Delivered,Silver,139.59,5,2023-11-02,2023-09-06,697.95
+ORD-1314,Bob,Sports,Crypto,West,Shipped,Bronze,256.74,8,2023-06-15,2023-03-17,2053.92
+ORD-1315,Bob,Clothing,Debit Card,South,Shipped,Bronze,43.37,7,2023-10-06,2023-11-06,303.59
+ORD-1316,Charlie,Beauty,PayPal,Central,Delivered,Bronze,116.91,4,2023-02-28,2023-01-19,467.64
+ORD-1317,Bob,Clothing,Crypto,North,Processing,Bronze,468.34,4,2023-03-31,2023-02-26,1873.36
+ORD-1318,Bob,Home,Credit Card,East,Shipped,Bronze,238.4,6,2023-11-27,2023-01-12,1430.4
+ORD-1319,Charlie,Clothing,Debit Card,Central,Cancelled,Gold,228.24,6,2023-07-13,2023-11-30,1369.44
+ORD-1320,Bob,Clothing,Debit Card,North,Shipped,Gold,17.14,9,2023-05-03,2023-02-19,154.26
+ORD-1321,Bob,Home,Debit Card,West,Cancelled,Gold,131.23,5,2023-05-16,2023-11-25,656.15
+ORD-1322,Bob,Sports,Crypto,South,Delivered,Silver,434.48,8,2023-05-19,2023-04-28,3475.84
+ORD-1323,Alice,Sports,PayPal,South,Shipped,Bronze,90.67,5,2023-08-17,2023-05-31,453.35
+ORD-1324,Alice,Clothing,PayPal,South,Processing,Gold,213.41,2,2023-10-01,2023-06-19,426.82
+ORD-1325,Alice,Home,Debit Card,West,Shipped,Silver,17.02,6,2023-02-19,2023-05-23,102.12
+ORD-1326,Charlie,Home,Credit Card,North,Shipped,Gold,244.38,9,2023-04-28,2023-05-01,2199.42
+ORD-1327,Edward,Beauty,Credit Card,West,Shipped,Gold,20.3,3,2023-07-21,2023-10-30,60.900000000000006
+ORD-1328,Bob,Sports,PayPal,South,Delivered,Bronze,411.61,1,2023-07-10,2023-10-07,411.61
+ORD-1329,Bob,Electronics,Credit Card,Central,Processing,Silver,414.18,1,2023-12-30,2023-10-08,414.18
+ORD-1330,Charlie,Sports,PayPal,East,Shipped,Bronze,395.99,3,2023-11-19,2023-12-08,1187.97
+ORD-1331,Bob,Sports,Debit Card,West,Processing,Bronze,148.85,5,2023-06-30,2023-11-13,744.25
+ORD-1332,Alice,Beauty,PayPal,West,Delivered,Gold,420.25,3,2023-03-19,2023-07-01,1260.75
+ORD-1333,Edward,Electronics,PayPal,North,Cancelled,Bronze,276.07,9,2023-03-16,2023-11-30,2484.63
+ORD-1334,Diana,Beauty,Debit Card,North,Shipped,Silver,193.17,8,2023-10-22,2023-12-24,1545.36
+ORD-1335,Bob,Electronics,Credit Card,West,Processing,Bronze,316.41,3,2023-10-08,2023-06-07,949.23
+ORD-1336,Alice,Clothing,PayPal,South,Processing,Bronze,16.05,9,2023-01-21,2023-07-24,144.45000000000002
+ORD-1337,Diana,Electronics,PayPal,East,Delivered,Bronze,80.05,6,2023-06-20,2023-04-29,480.29999999999995
+ORD-1338,Edward,Beauty,Debit Card,North,Shipped,Gold,373.72,7,2023-01-15,2023-06-12,2616.04
+ORD-1339,Diana,Sports,Credit Card,South,Cancelled,Silver,129.64,4,2023-07-30,2023-02-15,518.56
+ORD-1340,Alice,Electronics,PayPal,Central,Processing,Gold,303.02,4,2023-02-17,2023-09-08,1212.08
+ORD-1341,Diana,Electronics,Debit Card,North,Shipped,Gold,198.7,2,2023-03-27,2023-03-13,397.4
+ORD-1342,Charlie,Home,PayPal,South,Cancelled,Gold,428.85,5,2023-05-29,2023-11-26,2144.25
+ORD-1343,Diana,Sports,Crypto,South,Processing,Gold,476.68,8,2023-07-07,2023-12-04,3813.44
+ORD-1344,Bob,Clothing,Debit Card,East,Processing,Gold,442.95,7,2023-11-02,2023-07-19,3100.65
+ORD-1345,Bob,Beauty,Credit Card,East,Cancelled,Silver,142.6,7,2023-05-31,2023-04-04,998.1999999999999
+ORD-1346,Charlie,Clothing,Credit Card,Central,Cancelled,Bronze,105.14,6,2023-05-21,2023-04-25,630.84
+ORD-1347,Alice,Sports,Credit Card,South,Delivered,Gold,242.47,3,2023-03-10,2023-12-29,727.41
+ORD-1348,Bob,Electronics,Credit Card,South,Shipped,Gold,13.59,5,2023-09-17,2023-05-29,67.95
+ORD-1349,Edward,Electronics,PayPal,East,Shipped,Silver,22.65,1,2023-11-30,2023-10-06,22.65
+ORD-1350,Bob,Sports,PayPal,North,Delivered,Silver,281.11,7,2023-01-09,2023-07-02,1967.77
+ORD-1351,Bob,Electronics,Credit Card,North,Processing,Bronze,265.02,9,2023-05-01,2023-09-02,2385.18
+ORD-1352,Alice,Electronics,Credit Card,West,Cancelled,Silver,497.35,1,2023-04-11,2023-11-26,497.35
+ORD-1353,Diana,Electronics,Credit Card,East,Cancelled,Bronze,108.9,2,2023-05-29,2023-11-19,217.8
+ORD-1354,Bob,Beauty,PayPal,West,Cancelled,Gold,136.47,3,2023-05-26,2023-12-01,409.40999999999997
+ORD-1355,Charlie,Beauty,Credit Card,East,Processing,Gold,65.63,3,2023-12-19,2023-06-06,196.89
+ORD-1356,Diana,Home,Credit Card,Central,Cancelled,Bronze,459.6,8,2023-08-31,2023-04-18,3676.8
+ORD-1357,Edward,Clothing,Crypto,South,Cancelled,Silver,391.13,7,2023-08-29,2023-03-20,2737.91
+ORD-1358,Alice,Sports,Crypto,Central,Delivered,Bronze,412.95,6,2023-12-03,2023-05-12,2477.7
+ORD-1359,Edward,Sports,Credit Card,East,Processing,Silver,452.35,4,2023-02-12,2023-07-22,1809.4
+ORD-1360,Diana,Sports,Debit Card,South,Shipped,Gold,267.2,9,2023-04-05,2023-06-07,2404.7999999999997
+ORD-1361,Diana,Home,Credit Card,North,Delivered,Silver,231.08,1,2023-08-14,2023-03-01,231.08
+ORD-1362,Diana,Beauty,Crypto,North,Delivered,Bronze,171.89,2,2023-01-06,2023-10-09,343.78
+ORD-1363,Edward,Home,Debit Card,West,Shipped,Bronze,298.72,4,2023-08-02,2023-12-15,1194.88
+ORD-1364,Diana,Sports,Debit Card,East,Delivered,Gold,232.6,3,2023-07-25,2023-01-23,697.8
+ORD-1365,Edward,Clothing,Credit Card,East,Processing,Silver,231.27,1,2023-03-08,2023-06-12,231.27
+ORD-1366,Diana,Electronics,Crypto,North,Cancelled,Silver,469.09,5,2023-04-10,2023-01-30,2345.45
+ORD-1367,Charlie,Beauty,Crypto,Central,Processing,Silver,492.18,7,2023-01-12,2023-06-22,3445.26
+ORD-1368,Diana,Beauty,Debit Card,South,Shipped,Gold,400.28,2,2023-08-25,2023-01-27,800.56
+ORD-1369,Edward,Home,Credit Card,Central,Shipped,Silver,380.81,5,2023-11-18,2023-02-20,1904.05
+ORD-1370,Bob,Beauty,PayPal,Central,Delivered,Bronze,343.47,6,2023-09-15,2023-01-17,2060.82
+ORD-1371,Diana,Sports,PayPal,North,Processing,Silver,91.38,7,2023-12-03,2023-08-09,639.66
+ORD-1372,Bob,Sports,Crypto,North,Processing,Gold,38.96,1,2023-05-15,2023-11-22,38.96
+ORD-1373,Charlie,Home,PayPal,North,Shipped,Silver,348.46,7,2023-08-10,2023-07-17,2439.22
+ORD-1374,Alice,Sports,Crypto,West,Processing,Silver,367.11,4,2023-06-05,2023-05-28,1468.44
+ORD-1375,Charlie,Clothing,Crypto,Central,Shipped,Bronze,33.02,8,2023-05-22,2023-03-18,264.16
+ORD-1376,Diana,Home,Crypto,East,Processing,Silver,464.75,4,2023-06-07,2023-06-09,1859.0
+ORD-1377,Bob,Clothing,PayPal,South,Processing,Bronze,54.66,6,2023-11-22,2023-03-22,327.96
+ORD-1378,Bob,Electronics,Crypto,West,Processing,Bronze,150.09,9,2023-12-10,2023-06-22,1350.81
+ORD-1379,Edward,Clothing,Debit Card,East,Shipped,Gold,339.47,5,2023-09-19,2023-10-18,1697.3500000000001
+ORD-1380,Bob,Electronics,Credit Card,Central,Delivered,Bronze,93.24,4,2023-10-10,2023-03-30,372.96
+ORD-1381,Edward,Electronics,Credit Card,North,Processing,Bronze,37.15,8,2023-12-04,2023-07-05,297.2
+ORD-1382,Alice,Clothing,Crypto,Central,Shipped,Gold,172.26,9,2023-12-10,2023-11-15,1550.34
+ORD-1383,Diana,Home,Credit Card,South,Shipped,Bronze,385.33,4,2023-08-17,2023-10-28,1541.32
+ORD-1384,Edward,Sports,PayPal,West,Processing,Gold,212.7,3,2023-10-07,2023-04-26,638.0999999999999
+ORD-1385,Alice,Sports,PayPal,West,Processing,Silver,329.96,8,2023-12-24,2023-08-22,2639.68
+ORD-1386,Bob,Electronics,Credit Card,South,Delivered,Gold,294.01,5,2023-10-17,2023-04-10,1470.05
+ORD-1387,Bob,Electronics,PayPal,East,Shipped,Bronze,20.89,2,2023-06-17,2023-06-21,41.78
+ORD-1388,Alice,Home,Credit Card,East,Shipped,Gold,494.38,9,2023-02-16,2023-06-09,4449.42
+ORD-1389,Bob,Beauty,Credit Card,West,Cancelled,Bronze,30.3,3,2023-07-22,2023-04-19,90.9
+ORD-1390,Alice,Clothing,Credit Card,West,Shipped,Silver,484.22,2,2023-08-02,2023-07-16,968.44
+ORD-1391,Edward,Electronics,Crypto,North,Delivered,Gold,279.43,1,2023-09-03,2023-11-30,279.43
+ORD-1392,Edward,Sports,Credit Card,East,Cancelled,Silver,481.95,8,2023-01-24,2023-05-16,3855.6
+ORD-1393,Alice,Home,Crypto,South,Cancelled,Bronze,66.23,3,2023-11-17,2023-12-25,198.69
+ORD-1394,Edward,Clothing,Credit Card,East,Cancelled,Bronze,250.3,7,2023-10-01,2023-05-22,1752.1000000000001
+ORD-1395,Edward,Home,Credit Card,North,Processing,Silver,93.06,1,2023-02-13,2023-12-01,93.06
+ORD-1396,Edward,Clothing,Credit Card,West,Processing,Gold,34.98,1,2023-11-28,2023-10-01,34.98
+ORD-1397,Charlie,Clothing,PayPal,West,Shipped,Gold,312.59,9,2023-11-09,2023-02-11,2813.31
+ORD-1398,Diana,Electronics,Crypto,North,Cancelled,Bronze,111.81,8,2023-12-29,2023-02-18,894.48
+ORD-1399,Bob,Home,Crypto,South,Delivered,Silver,297.97,3,2023-06-05,2023-06-16,893.9100000000001
+ORD-1400,Charlie,Home,Credit Card,West,Processing,Silver,65.06,6,2023-07-18,2023-12-01,390.36
+ORD-1401,Edward,Sports,Credit Card,Central,Delivered,Gold,172.67,3,2023-06-11,2023-09-14,518.01
+ORD-1402,Alice,Sports,PayPal,West,Delivered,Gold,393.0,4,2023-08-22,2023-06-22,1572.0
+ORD-1403,Edward,Electronics,PayPal,Central,Processing,Gold,224.16,1,2023-06-12,2023-10-16,224.16
+ORD-1404,Diana,Electronics,PayPal,North,Processing,Silver,317.6,5,2023-04-26,2023-10-05,1588.0
+ORD-1405,Edward,Beauty,Crypto,North,Processing,Gold,327.25,1,2023-04-03,2023-01-24,327.25
+ORD-1406,Alice,Sports,Crypto,West,Processing,Gold,423.44,1,2023-02-11,2023-08-31,423.44
+ORD-1407,Diana,Clothing,Crypto,East,Cancelled,Bronze,169.21,7,2023-10-11,2023-10-01,1184.47
+ORD-1408,Edward,Home,Credit Card,Central,Cancelled,Gold,346.77,6,2023-07-29,2023-11-10,2080.62
+ORD-1409,Diana,Electronics,Crypto,South,Cancelled,Gold,481.19,2,2023-07-25,2023-02-04,962.38
+ORD-1410,Bob,Home,Debit Card,West,Cancelled,Silver,367.82,2,2023-08-08,2023-11-14,735.64
+ORD-1411,Bob,Home,Debit Card,South,Shipped,Silver,250.04,7,2023-10-07,2023-04-18,1750.28
+ORD-1412,Edward,Beauty,PayPal,West,Cancelled,Bronze,319.05,1,2023-05-16,2023-06-23,319.05
+ORD-1413,Diana,Sports,Crypto,East,Processing,Gold,372.44,2,2023-04-16,2023-07-09,744.88
+ORD-1414,Alice,Electronics,Debit Card,East,Delivered,Bronze,310.02,8,2023-04-28,2023-05-12,2480.16
+ORD-1415,Edward,Home,PayPal,East,Cancelled,Silver,18.17,6,2023-08-25,2023-08-02,109.02000000000001
+ORD-1416,Bob,Electronics,Crypto,East,Shipped,Bronze,105.44,2,2023-11-05,2023-10-12,210.88
+ORD-1417,Bob,Clothing,Credit Card,North,Processing,Silver,407.13,7,2023-04-10,2023-09-14,2849.91
+ORD-1418,Edward,Beauty,Debit Card,North,Delivered,Bronze,143.6,4,2023-09-18,2023-01-23,574.4
+ORD-1419,Diana,Clothing,Credit Card,Central,Delivered,Bronze,368.47,2,2023-11-01,2023-07-23,736.94
+ORD-1420,Bob,Electronics,Crypto,South,Cancelled,Gold,192.34,6,2023-12-20,2023-08-12,1154.04
+ORD-1421,Diana,Electronics,Debit Card,West,Delivered,Bronze,265.72,9,2023-10-13,2023-05-20,2391.4800000000005
+ORD-1422,Bob,Sports,Crypto,West,Cancelled,Gold,43.31,9,2023-11-24,2023-08-15,389.79
+ORD-1423,Bob,Home,Credit Card,North,Cancelled,Gold,98.8,8,2023-04-13,2023-01-07,790.4
+ORD-1424,Charlie,Home,Debit Card,West,Processing,Gold,479.03,3,2023-03-04,2023-08-28,1437.09
+ORD-1425,Bob,Clothing,Credit Card,North,Processing,Gold,446.17,3,2023-06-24,2023-12-12,1338.51
+ORD-1426,Alice,Beauty,Crypto,Central,Shipped,Bronze,329.61,2,2023-10-09,2023-08-20,659.22
+ORD-1427,Edward,Home,Crypto,South,Processing,Silver,235.23,5,2023-10-20,2023-05-26,1176.1499999999999
+ORD-1428,Edward,Sports,Credit Card,Central,Processing,Silver,341.12,4,2023-08-14,2023-01-13,1364.48
+ORD-1429,Diana,Clothing,Debit Card,East,Cancelled,Silver,313.12,7,2023-01-07,2023-07-13,2191.84
+ORD-1430,Bob,Clothing,Credit Card,East,Processing,Bronze,288.59,4,2023-05-07,2023-12-20,1154.36
+ORD-1431,Alice,Sports,Crypto,East,Cancelled,Gold,39.0,9,2023-04-02,2023-06-18,351.0
+ORD-1432,Diana,Beauty,Credit Card,Central,Cancelled,Silver,320.07,2,2023-07-09,2023-05-23,640.14
+ORD-1433,Charlie,Sports,Crypto,West,Processing,Bronze,386.77,6,2023-12-25,2023-10-07,2320.62
+ORD-1434,Diana,Beauty,Credit Card,South,Shipped,Gold,497.1,7,2023-02-22,2023-10-22,3479.7000000000003
+ORD-1435,Diana,Sports,Debit Card,East,Shipped,Silver,15.43,4,2023-08-30,2023-02-26,61.72
+ORD-1436,Bob,Sports,Debit Card,East,Delivered,Gold,367.78,6,2023-05-12,2023-06-28,2206.68
+ORD-1437,Charlie,Electronics,Credit Card,East,Delivered,Silver,290.18,7,2023-12-30,2023-04-24,2031.26
+ORD-1438,Diana,Clothing,Credit Card,South,Processing,Silver,222.69,4,2023-04-22,2023-07-26,890.76
+ORD-1439,Alice,Sports,Debit Card,East,Shipped,Silver,72.51,8,2023-01-07,2023-05-20,580.08
+ORD-1440,Alice,Sports,Crypto,South,Cancelled,Gold,210.45,9,2023-08-18,2023-01-08,1894.05
+ORD-1441,Edward,Home,Debit Card,East,Delivered,Bronze,183.64,1,2023-06-05,2023-06-08,183.64
+ORD-1442,Charlie,Clothing,Crypto,Central,Cancelled,Gold,158.39,7,2023-07-16,2023-06-25,1108.73
+ORD-1443,Charlie,Home,Credit Card,Central,Delivered,Silver,368.13,9,2023-11-19,2023-12-28,3313.17
+ORD-1444,Edward,Clothing,Credit Card,South,Processing,Gold,353.36,5,2023-12-30,2023-02-20,1766.8000000000002
+ORD-1445,Diana,Home,Crypto,Central,Shipped,Bronze,298.62,2,2023-08-11,2023-04-08,597.24
+ORD-1446,Charlie,Sports,Credit Card,South,Delivered,Gold,469.95,6,2023-09-07,2023-02-21,2819.7
+ORD-1447,Alice,Sports,Crypto,Central,Shipped,Bronze,181.43,7,2023-03-24,2023-09-01,1270.01
+ORD-1448,Alice,Electronics,PayPal,Central,Cancelled,Bronze,129.46,2,2023-08-28,2023-12-17,258.92
+ORD-1449,Bob,Home,Debit Card,South,Processing,Gold,331.39,2,2023-12-26,2023-08-05,662.78
+ORD-1450,Charlie,Beauty,PayPal,West,Shipped,Silver,107.42,1,2023-11-19,2023-12-10,107.42
+ORD-1451,Diana,Electronics,Crypto,Central,Processing,Bronze,164.36,4,2023-09-20,2023-11-24,657.44
+ORD-1452,Edward,Home,Debit Card,East,Shipped,Gold,120.06,7,2023-07-08,2023-05-23,840.4200000000001
+ORD-1453,Edward,Home,Crypto,West,Cancelled,Bronze,43.89,9,2023-10-17,2023-07-28,395.01
+ORD-1454,Diana,Electronics,Debit Card,South,Cancelled,Silver,415.47,3,2023-12-28,2023-03-18,1246.41
+ORD-1455,Bob,Sports,Debit Card,West,Processing,Gold,134.72,7,2023-02-27,2023-01-08,943.04
+ORD-1456,Edward,Home,Debit Card,North,Cancelled,Gold,241.78,7,2023-01-09,2023-03-21,1692.46
+ORD-1457,Charlie,Sports,Debit Card,North,Delivered,Gold,31.22,7,2023-10-31,2023-11-29,218.54
+ORD-1458,Bob,Electronics,Crypto,Central,Shipped,Silver,352.68,2,2023-04-25,2023-03-22,705.36
+ORD-1459,Charlie,Sports,Debit Card,Central,Cancelled,Bronze,171.97,6,2023-07-29,2023-11-04,1031.82
+ORD-1460,Alice,Clothing,Debit Card,East,Delivered,Gold,374.92,2,2023-02-10,2023-09-17,749.84
+ORD-1461,Bob,Beauty,PayPal,West,Processing,Bronze,212.08,6,2023-10-31,2023-04-16,1272.48
+ORD-1462,Edward,Home,Credit Card,North,Delivered,Bronze,105.92,3,2023-06-22,2023-04-20,317.76
+ORD-1463,Bob,Beauty,Credit Card,Central,Processing,Silver,261.46,2,2023-08-22,2023-12-03,522.92
+ORD-1464,Bob,Sports,PayPal,West,Processing,Gold,73.95,6,2023-10-08,2023-02-12,443.70000000000005
+ORD-1465,Bob,Home,PayPal,Central,Shipped,Bronze,225.86,2,2023-03-19,2023-11-14,451.72
+ORD-1466,Bob,Sports,Crypto,Central,Shipped,Gold,165.48,5,2023-04-18,2023-10-06,827.4
+ORD-1467,Charlie,Clothing,Crypto,North,Delivered,Gold,456.86,2,2023-10-08,2023-04-02,913.72
+ORD-1468,Alice,Electronics,Crypto,North,Shipped,Silver,39.86,3,2023-02-08,2023-08-03,119.58
+ORD-1469,Diana,Home,PayPal,Central,Shipped,Gold,350.07,3,2023-04-29,2023-03-22,1050.21
+ORD-1470,Bob,Clothing,PayPal,South,Shipped,Gold,99.55,6,2023-12-01,2023-03-22,597.3
+ORD-1471,Edward,Clothing,Debit Card,Central,Delivered,Bronze,166.33,6,2023-12-02,2023-02-01,997.98
+ORD-1472,Bob,Home,Crypto,Central,Cancelled,Silver,213.6,3,2023-01-27,2023-09-06,640.8
+ORD-1473,Edward,Sports,Crypto,East,Shipped,Gold,454.93,3,2023-04-14,2023-03-11,1364.79
+ORD-1474,Charlie,Clothing,Crypto,East,Shipped,Bronze,128.86,1,2023-03-15,2023-09-27,128.86
+ORD-1475,Edward,Beauty,Credit Card,East,Delivered,Silver,54.74,7,2023-07-10,2023-07-28,383.18
+ORD-1476,Diana,Clothing,Debit Card,South,Cancelled,Silver,166.16,8,2023-11-20,2023-03-03,1329.28
+ORD-1477,Alice,Sports,Crypto,South,Shipped,Bronze,61.29,2,2023-05-27,2023-07-24,122.58
+ORD-1478,Edward,Sports,Crypto,Central,Processing,Bronze,73.01,4,2023-09-12,2023-08-17,292.04
+ORD-1479,Edward,Beauty,Crypto,East,Delivered,Bronze,291.19,7,2023-10-11,2023-05-26,2038.33
+ORD-1480,Alice,Clothing,Credit Card,South,Shipped,Bronze,39.84,8,2023-08-01,2023-03-29,318.72
+ORD-1481,Diana,Sports,Credit Card,North,Shipped,Bronze,25.16,1,2023-05-03,2023-05-27,25.16
+ORD-1482,Bob,Home,PayPal,Central,Processing,Gold,360.06,4,2023-07-25,2023-12-22,1440.24
+ORD-1483,Edward,Electronics,Debit Card,West,Processing,Gold,187.21,6,2023-08-28,2023-02-06,1123.26
+ORD-1484,Alice,Electronics,PayPal,Central,Delivered,Silver,71.43,3,2023-12-05,2023-06-05,214.29000000000002
+ORD-1485,Charlie,Electronics,Debit Card,West,Delivered,Gold,134.27,5,2023-10-13,2023-06-11,671.35
+ORD-1486,Alice,Clothing,Credit Card,East,Processing,Gold,324.62,9,2023-01-22,2023-05-25,2921.58
+ORD-1487,Charlie,Beauty,Crypto,West,Delivered,Gold,145.01,3,2023-09-16,2023-09-12,435.03
+ORD-1488,Diana,Sports,PayPal,East,Processing,Bronze,252.32,5,2023-12-23,2023-11-03,1261.6
+ORD-1489,Bob,Home,Crypto,North,Shipped,Silver,69.63,8,2023-04-15,2023-04-26,557.04
+ORD-1490,Alice,Home,PayPal,West,Processing,Silver,298.17,6,2023-09-15,2023-05-28,1789.02
+ORD-1491,Edward,Clothing,Credit Card,Central,Processing,Silver,164.88,4,2023-07-23,2023-08-01,659.52
+ORD-1492,Diana,Electronics,Credit Card,East,Cancelled,Silver,317.21,8,2023-11-06,2023-08-16,2537.68
+ORD-1493,Alice,Clothing,Credit Card,Central,Processing,Gold,406.11,3,2023-09-19,2023-02-16,1218.33
+ORD-1494,Edward,Beauty,PayPal,South,Processing,Gold,309.71,3,2023-04-17,2023-09-25,929.1299999999999
+ORD-1495,Alice,Beauty,Debit Card,East,Cancelled,Bronze,154.92,4,2023-09-08,2023-09-05,619.68
+ORD-1496,Charlie,Sports,PayPal,West,Delivered,Silver,135.31,9,2023-08-09,2023-01-07,1217.79
+ORD-1497,Alice,Sports,Debit Card,East,Cancelled,Gold,170.44,5,2023-08-10,2023-05-09,852.2
+ORD-1498,Alice,Beauty,PayPal,Central,Shipped,Gold,90.66,8,2023-09-15,2023-09-29,725.28
+ORD-1499,Alice,Beauty,PayPal,North,Cancelled,Bronze,98.77,6,2023-07-20,2023-03-29,592.62
+ORD-1500,Diana,Beauty,Credit Card,East,Shipped,Bronze,397.44,3,2023-09-15,2023-01-20,1192.32
+ORD-1501,Alice,Clothing,Crypto,West,Delivered,Bronze,198.52,8,2023-12-15,2023-12-04,1588.16
+ORD-1502,Edward,Beauty,Crypto,South,Cancelled,Gold,223.64,9,2023-08-13,2023-03-04,2012.7599999999998
+ORD-1503,Charlie,Home,Debit Card,North,Cancelled,Gold,301.08,8,2023-07-21,2023-06-30,2408.64
+ORD-1504,Charlie,Electronics,Crypto,South,Delivered,Bronze,298.93,4,2023-08-14,2023-03-08,1195.72
+ORD-1505,Alice,Beauty,PayPal,East,Shipped,Silver,43.01,6,2023-08-24,2023-02-22,258.06
+ORD-1506,Diana,Electronics,PayPal,Central,Cancelled,Bronze,417.45,1,2023-07-02,2023-11-07,417.45
+ORD-1507,Diana,Clothing,Credit Card,Central,Shipped,Bronze,96.89,4,2023-07-19,2023-09-07,387.56
+ORD-1508,Edward,Electronics,Credit Card,West,Cancelled,Bronze,364.31,8,2023-12-23,2023-10-20,2914.48
+ORD-1509,Alice,Clothing,Crypto,Central,Processing,Bronze,388.61,1,2023-09-03,2023-10-17,388.61
+ORD-1510,Charlie,Home,Debit Card,North,Cancelled,Gold,360.3,3,2023-12-19,2023-12-02,1080.9
+ORD-1511,Diana,Clothing,Crypto,Central,Delivered,Silver,293.7,1,2023-04-21,2023-01-19,293.7
+ORD-1512,Alice,Clothing,Crypto,West,Delivered,Bronze,17.16,9,2023-01-06,2023-12-08,154.44
+ORD-1513,Diana,Sports,Crypto,East,Shipped,Silver,186.58,2,2023-08-24,2023-09-16,373.16
+ORD-1514,Diana,Beauty,Crypto,East,Cancelled,Silver,306.37,9,2023-05-07,2023-04-06,2757.33
+ORD-1515,Charlie,Beauty,PayPal,Central,Shipped,Silver,199.85,4,2023-04-14,2023-10-10,799.4
+ORD-1516,Bob,Home,Debit Card,South,Shipped,Bronze,433.11,2,2023-08-25,2023-07-29,866.22
+ORD-1517,Edward,Home,PayPal,East,Processing,Gold,161.31,4,2023-06-04,2023-04-08,645.24
+ORD-1518,Edward,Beauty,Debit Card,Central,Processing,Bronze,153.83,6,2023-09-14,2023-08-17,922.98
+ORD-1519,Charlie,Sports,Credit Card,West,Delivered,Silver,140.34,7,2023-08-23,2023-11-01,982.38
+ORD-1520,Diana,Beauty,Crypto,Central,Shipped,Silver,173.06,3,2023-10-16,2023-11-18,519.1800000000001
+ORD-1521,Alice,Sports,PayPal,East,Delivered,Gold,283.13,3,2023-02-09,2023-07-22,849.39
+ORD-1522,Diana,Home,Debit Card,West,Cancelled,Bronze,356.44,8,2023-10-15,2023-10-02,2851.52
+ORD-1523,Charlie,Electronics,Credit Card,Central,Shipped,Silver,334.66,5,2023-07-16,2023-08-26,1673.3000000000002
+ORD-1524,Edward,Home,Credit Card,North,Shipped,Gold,405.78,4,2023-09-30,2023-02-19,1623.12
+ORD-1525,Diana,Home,Crypto,West,Cancelled,Silver,444.1,7,2023-09-21,2023-03-09,3108.7000000000003
+ORD-1526,Edward,Clothing,Debit Card,North,Cancelled,Gold,409.88,7,2023-02-26,2023-08-22,2869.16
+ORD-1527,Alice,Clothing,PayPal,South,Delivered,Gold,19.28,9,2023-10-25,2023-09-10,173.52
+ORD-1528,Edward,Clothing,Crypto,West,Delivered,Bronze,370.6,9,2023-04-08,2023-09-07,3335.4
+ORD-1529,Edward,Clothing,PayPal,North,Cancelled,Silver,112.12,5,2023-05-17,2023-03-20,560.6
+ORD-1530,Bob,Sports,Credit Card,East,Delivered,Bronze,75.13,8,2023-03-28,2023-06-10,601.04
+ORD-1531,Bob,Beauty,PayPal,East,Cancelled,Silver,322.86,1,2023-08-30,2023-08-15,322.86
+ORD-1532,Bob,Electronics,PayPal,South,Shipped,Bronze,166.67,9,2023-07-18,2023-07-13,1500.03
+ORD-1533,Edward,Home,Crypto,West,Shipped,Silver,37.99,8,2023-11-06,2023-02-25,303.92
+ORD-1534,Charlie,Sports,PayPal,West,Processing,Bronze,77.44,6,2023-03-25,2023-04-02,464.64
+ORD-1535,Edward,Electronics,Crypto,West,Shipped,Gold,10.46,3,2023-08-30,2023-11-13,31.380000000000003
+ORD-1536,Charlie,Sports,Credit Card,South,Cancelled,Silver,452.58,3,2023-10-08,2023-12-09,1357.74
+ORD-1537,Charlie,Sports,Crypto,West,Delivered,Silver,22.06,8,2023-11-19,2023-03-11,176.48
+ORD-1538,Bob,Home,Crypto,East,Processing,Gold,112.63,5,2023-09-09,2023-06-03,563.15
+ORD-1539,Diana,Beauty,Debit Card,North,Delivered,Bronze,213.97,7,2023-07-09,2023-01-24,1497.79
+ORD-1540,Alice,Clothing,PayPal,East,Cancelled,Silver,184.72,5,2023-06-01,2023-02-06,923.6
+ORD-1541,Bob,Beauty,Credit Card,East,Shipped,Silver,456.75,8,2023-10-29,2023-11-28,3654.0
+ORD-1542,Bob,Home,Crypto,North,Processing,Bronze,29.74,4,2023-10-05,2023-10-12,118.96
+ORD-1543,Diana,Home,Credit Card,East,Cancelled,Gold,260.99,2,2023-05-19,2023-02-19,521.98
+ORD-1544,Alice,Home,Debit Card,South,Processing,Bronze,343.43,3,2023-06-25,2023-03-18,1030.29
+ORD-1545,Edward,Electronics,PayPal,North,Processing,Bronze,466.53,8,2023-01-08,2023-12-24,3732.24
+ORD-1546,Edward,Beauty,Crypto,East,Shipped,Bronze,313.98,7,2023-10-22,2023-11-13,2197.86
+ORD-1547,Bob,Beauty,PayPal,Central,Cancelled,Silver,403.84,2,2023-08-23,2023-12-13,807.68
+ORD-1548,Alice,Sports,Debit Card,East,Delivered,Gold,51.03,6,2023-06-12,2023-05-17,306.18
+ORD-1549,Bob,Sports,Debit Card,South,Processing,Gold,199.11,9,2023-02-18,2023-02-28,1791.9900000000002
+ORD-1550,Charlie,Sports,Credit Card,West,Processing,Bronze,193.23,4,2023-10-29,2023-03-06,772.92
+ORD-1551,Bob,Home,Crypto,East,Delivered,Silver,444.28,9,2023-02-07,2023-12-15,3998.5199999999995
+ORD-1552,Bob,Beauty,Credit Card,West,Cancelled,Bronze,84.17,2,2023-05-16,2023-01-12,168.34
+ORD-1553,Edward,Home,Debit Card,Central,Processing,Silver,84.42,2,2023-11-06,2023-10-03,168.84
+ORD-1554,Edward,Electronics,PayPal,East,Processing,Silver,170.99,9,2023-08-07,2023-09-07,1538.91
+ORD-1555,Edward,Sports,Credit Card,North,Processing,Silver,36.69,7,2023-12-14,2023-06-29,256.83
+ORD-1556,Charlie,Home,Credit Card,West,Cancelled,Silver,99.4,7,2023-10-23,2023-04-30,695.8000000000001
+ORD-1557,Edward,Home,PayPal,Central,Cancelled,Gold,482.95,1,2023-02-03,2023-11-17,482.95
+ORD-1558,Alice,Electronics,Credit Card,North,Delivered,Silver,219.81,6,2023-12-18,2023-10-02,1318.8600000000001
+ORD-1559,Diana,Clothing,PayPal,North,Cancelled,Silver,319.69,7,2023-03-20,2023-07-16,2237.83
+ORD-1560,Alice,Beauty,Crypto,North,Cancelled,Bronze,365.79,6,2023-08-24,2023-06-03,2194.7400000000002
+ORD-1561,Alice,Clothing,PayPal,North,Shipped,Bronze,189.81,6,2023-09-30,2023-05-15,1138.8600000000001
+ORD-1562,Edward,Sports,Crypto,East,Delivered,Gold,82.14,2,2023-06-10,2023-04-16,164.28
+ORD-1563,Diana,Home,PayPal,East,Processing,Bronze,111.22,6,2023-06-24,2023-11-10,667.3199999999999
+ORD-1564,Diana,Electronics,Debit Card,East,Cancelled,Silver,163.5,4,2023-11-04,2023-10-01,654.0
+ORD-1565,Diana,Electronics,Debit Card,Central,Processing,Bronze,321.67,9,2023-08-09,2023-10-23,2895.03
+ORD-1566,Charlie,Beauty,Crypto,Central,Processing,Gold,205.16,1,2023-01-09,2023-08-02,205.16
+ORD-1567,Edward,Clothing,Crypto,Central,Shipped,Bronze,13.34,8,2023-10-16,2023-12-31,106.72
+ORD-1568,Diana,Beauty,Debit Card,South,Cancelled,Bronze,266.47,5,2023-04-23,2023-12-08,1332.3500000000001
+ORD-1569,Charlie,Home,Crypto,Central,Delivered,Gold,461.54,1,2023-07-24,2023-03-12,461.54
+ORD-1570,Bob,Beauty,PayPal,East,Cancelled,Gold,407.92,4,2023-07-05,2023-01-14,1631.68
+ORD-1571,Bob,Electronics,PayPal,East,Processing,Silver,414.35,1,2023-12-07,2023-02-22,414.35
+ORD-1572,Charlie,Electronics,Debit Card,South,Delivered,Bronze,399.58,6,2023-07-16,2023-04-25,2397.48
+ORD-1573,Charlie,Sports,Credit Card,South,Cancelled,Silver,168.63,2,2023-09-23,2023-11-21,337.26
+ORD-1574,Edward,Sports,PayPal,Central,Processing,Bronze,384.94,5,2023-09-19,2023-08-11,1924.7
+ORD-1575,Edward,Home,Crypto,West,Processing,Bronze,80.15,7,2023-09-05,2023-03-02,561.0500000000001
+ORD-1576,Bob,Clothing,Credit Card,South,Shipped,Silver,332.28,2,2023-04-25,2023-10-14,664.56
+ORD-1577,Diana,Beauty,Credit Card,North,Shipped,Bronze,324.37,6,2023-05-01,2023-04-27,1946.22
+ORD-1578,Bob,Home,PayPal,East,Shipped,Bronze,22.53,6,2023-05-21,2023-05-17,135.18
+ORD-1579,Diana,Sports,PayPal,North,Processing,Bronze,396.11,5,2023-03-06,2023-03-16,1980.5500000000002
+ORD-1580,Diana,Beauty,Credit Card,East,Cancelled,Gold,452.59,5,2023-10-03,2023-03-28,2262.95
+ORD-1581,Edward,Sports,Credit Card,East,Shipped,Silver,141.03,3,2023-11-09,2023-03-02,423.09000000000003
+ORD-1582,Alice,Beauty,Debit Card,South,Cancelled,Gold,408.07,2,2023-08-27,2023-12-19,816.14
+ORD-1583,Alice,Clothing,Crypto,South,Shipped,Silver,50.38,7,2023-10-29,2023-10-02,352.66
+ORD-1584,Charlie,Home,Debit Card,North,Delivered,Silver,303.98,1,2023-01-10,2023-04-25,303.98
+ORD-1585,Edward,Beauty,PayPal,East,Delivered,Bronze,247.97,6,2023-08-21,2023-12-27,1487.82
+ORD-1586,Diana,Electronics,Debit Card,North,Shipped,Silver,277.5,6,2023-07-14,2023-03-21,1665.0
+ORD-1587,Alice,Electronics,Debit Card,West,Processing,Gold,463.84,3,2023-01-12,2023-06-11,1391.52
+ORD-1588,Diana,Beauty,Debit Card,North,Shipped,Gold,436.94,2,2023-06-26,2023-01-24,873.88
+ORD-1589,Alice,Beauty,Debit Card,Central,Shipped,Gold,394.69,2,2023-06-26,2023-05-15,789.38
+ORD-1590,Alice,Beauty,Crypto,North,Processing,Silver,144.11,9,2023-08-05,2023-11-29,1296.9900000000002
+ORD-1591,Alice,Electronics,Crypto,Central,Delivered,Gold,456.79,5,2023-01-11,2023-05-06,2283.9500000000003
+ORD-1592,Edward,Electronics,Credit Card,Central,Cancelled,Silver,57.78,7,2023-04-28,2023-02-14,404.46000000000004
+ORD-1593,Bob,Beauty,PayPal,Central,Shipped,Gold,428.13,5,2023-06-13,2023-06-20,2140.65
+ORD-1594,Diana,Sports,Debit Card,West,Processing,Gold,170.8,7,2023-02-08,2023-05-14,1195.6000000000001
+ORD-1595,Edward,Sports,Credit Card,North,Shipped,Silver,36.35,4,2023-02-22,2023-01-27,145.4
+ORD-1596,Edward,Clothing,Credit Card,North,Processing,Gold,337.98,8,2023-08-06,2023-10-10,2703.84
+ORD-1597,Edward,Home,Credit Card,West,Cancelled,Bronze,123.33,7,2023-07-25,2023-09-12,863.31
+ORD-1598,Edward,Sports,Crypto,East,Cancelled,Silver,129.35,5,2023-11-08,2023-01-13,646.75
+ORD-1599,Edward,Electronics,Debit Card,South,Delivered,Silver,159.96,6,2023-12-26,2023-01-17,959.76
+ORD-1600,Charlie,Sports,Debit Card,North,Processing,Silver,41.21,5,2023-02-25,2023-11-07,206.05
+ORD-1601,Diana,Clothing,PayPal,South,Processing,Bronze,96.79,7,2023-04-28,2023-11-20,677.5300000000001
+ORD-1602,Edward,Clothing,Debit Card,West,Delivered,Silver,12.52,2,2023-09-10,2023-02-25,25.04
+ORD-1603,Diana,Home,Debit Card,East,Delivered,Gold,228.25,5,2023-10-13,2023-08-01,1141.25
+ORD-1604,Charlie,Sports,Credit Card,East,Processing,Gold,51.29,3,2023-09-25,2023-02-11,153.87
+ORD-1605,Charlie,Electronics,PayPal,East,Delivered,Gold,344.5,9,2023-10-18,2023-04-14,3100.5
+ORD-1606,Diana,Electronics,Debit Card,West,Cancelled,Silver,125.46,6,2023-11-29,2023-07-16,752.76
+ORD-1607,Alice,Beauty,Crypto,Central,Shipped,Gold,472.35,3,2023-06-29,2023-07-14,1417.0500000000002
+ORD-1608,Bob,Electronics,Debit Card,Central,Cancelled,Silver,436.91,7,2023-12-24,2023-02-24,3058.3700000000003
+ORD-1609,Alice,Home,Credit Card,South,Delivered,Gold,151.83,4,2023-08-23,2023-05-25,607.32
+ORD-1610,Alice,Home,Crypto,Central,Processing,Bronze,393.78,3,2023-12-09,2023-06-21,1181.34
+ORD-1611,Alice,Electronics,Credit Card,Central,Processing,Bronze,403.59,8,2023-07-15,2023-11-11,3228.72
+ORD-1612,Edward,Electronics,Debit Card,East,Cancelled,Bronze,493.42,4,2023-11-04,2023-04-23,1973.68
+ORD-1613,Charlie,Beauty,Crypto,East,Processing,Bronze,302.94,1,2023-03-21,2023-07-30,302.94
+ORD-1614,Alice,Electronics,PayPal,South,Delivered,Silver,50.16,6,2023-05-15,2023-10-31,300.96
+ORD-1615,Charlie,Beauty,PayPal,North,Cancelled,Gold,326.95,1,2023-01-22,2023-04-24,326.95
+ORD-1616,Diana,Beauty,Crypto,South,Processing,Bronze,316.24,5,2023-11-27,2023-07-19,1581.2
+ORD-1617,Bob,Electronics,Crypto,South,Shipped,Silver,322.79,7,2023-08-13,2023-06-05,2259.53
+ORD-1618,Diana,Clothing,Credit Card,West,Shipped,Bronze,160.5,6,2023-02-27,2023-09-04,963.0
+ORD-1619,Diana,Clothing,Crypto,West,Delivered,Bronze,431.24,2,2023-04-03,2023-05-12,862.48
+ORD-1620,Edward,Beauty,Credit Card,South,Processing,Silver,480.14,4,2023-07-11,2023-04-19,1920.56
+ORD-1621,Bob,Electronics,Debit Card,South,Delivered,Silver,116.68,2,2023-04-13,2023-01-14,233.36
+ORD-1622,Diana,Clothing,Credit Card,South,Cancelled,Gold,53.19,1,2023-01-07,2023-12-26,53.19
+ORD-1623,Diana,Electronics,Crypto,Central,Shipped,Gold,105.32,3,2023-05-08,2023-06-01,315.96
+ORD-1624,Bob,Electronics,Crypto,West,Cancelled,Bronze,412.07,3,2023-02-24,2024-01-04,1236.21
+ORD-1625,Bob,Electronics,Debit Card,South,Processing,Bronze,341.56,7,2023-08-19,2024-01-03,2390.92
+ORD-1626,Diana,Sports,Crypto,East,Delivered,Gold,321.66,1,2023-12-28,2023-05-24,321.66
+ORD-1627,Bob,Electronics,Crypto,East,Delivered,Gold,206.88,9,2023-03-03,2023-07-13,1861.92
+ORD-1628,Diana,Sports,PayPal,Central,Delivered,Silver,293.14,6,2023-08-28,2023-04-08,1758.84
+ORD-1629,Diana,Beauty,PayPal,Central,Cancelled,Gold,160.86,4,2023-03-31,2023-08-21,643.44
+ORD-1630,Edward,Clothing,Debit Card,North,Shipped,Gold,243.83,3,2023-08-20,2023-03-08,731.49
+ORD-1631,Alice,Clothing,Credit Card,North,Cancelled,Bronze,398.6,3,2023-08-21,2023-12-10,1195.8000000000002
+ORD-1632,Diana,Clothing,PayPal,North,Cancelled,Gold,490.81,2,2023-12-20,2023-01-29,981.62
+ORD-1633,Charlie,Clothing,Credit Card,Central,Processing,Bronze,466.92,2,2023-11-29,2023-09-29,933.84
+ORD-1634,Alice,Clothing,Crypto,Central,Processing,Gold,467.59,5,2023-10-19,2023-10-12,2337.95
+ORD-1635,Alice,Clothing,PayPal,Central,Processing,Silver,207.09,9,2023-12-11,2023-01-15,1863.81
+ORD-1636,Alice,Clothing,Debit Card,East,Shipped,Gold,239.71,2,2023-06-01,2023-11-20,479.42
+ORD-1637,Edward,Beauty,Debit Card,Central,Shipped,Gold,355.76,2,2023-05-25,2023-07-24,711.52
+ORD-1638,Diana,Electronics,Debit Card,East,Processing,Gold,461.87,6,2023-05-10,2023-05-10,2771.2200000000003
+ORD-1639,Edward,Home,PayPal,North,Processing,Bronze,79.58,2,2023-05-21,2023-11-06,159.16
+ORD-1640,Diana,Sports,Credit Card,North,Shipped,Silver,159.08,4,2023-04-03,2023-07-13,636.32
+ORD-1641,Edward,Home,Crypto,North,Delivered,Gold,78.23,6,2023-04-24,2023-04-03,469.38
+ORD-1642,Edward,Home,Credit Card,South,Shipped,Bronze,309.88,5,2023-10-11,2023-12-25,1549.4
+ORD-1643,Charlie,Electronics,Credit Card,South,Shipped,Silver,160.09,1,2023-05-23,2023-04-30,160.09
+ORD-1644,Edward,Electronics,Crypto,West,Shipped,Bronze,169.79,6,2023-08-11,2023-12-22,1018.74
+ORD-1645,Bob,Electronics,Crypto,West,Processing,Bronze,44.75,1,2023-08-20,2023-06-30,44.75
+ORD-1646,Charlie,Clothing,PayPal,West,Delivered,Silver,181.4,3,2023-02-02,2023-01-18,544.2
+ORD-1647,Edward,Beauty,PayPal,South,Shipped,Gold,432.62,5,2023-10-03,2023-09-18,2163.1
+ORD-1648,Alice,Clothing,PayPal,South,Processing,Bronze,124.21,5,2023-06-19,2023-08-01,621.05
+ORD-1649,Bob,Beauty,PayPal,West,Cancelled,Bronze,350.64,6,2023-05-20,2023-10-12,2103.84
+ORD-1650,Bob,Beauty,PayPal,West,Cancelled,Gold,318.52,8,2023-12-23,2023-11-28,2548.16
+ORD-1651,Bob,Home,Crypto,Central,Shipped,Gold,433.11,5,2023-07-20,2023-11-25,2165.55
+ORD-1652,Charlie,Home,Credit Card,West,Cancelled,Silver,74.82,1,2023-01-23,2023-04-19,74.82
+ORD-1653,Edward,Beauty,PayPal,Central,Delivered,Silver,489.02,5,2023-08-12,2023-05-31,2445.1
+ORD-1654,Edward,Beauty,PayPal,East,Cancelled,Silver,295.49,3,2023-09-27,2023-10-10,886.47
+ORD-1655,Alice,Clothing,Credit Card,South,Cancelled,Gold,497.78,4,2023-12-13,2023-01-13,1991.12
+ORD-1656,Alice,Clothing,PayPal,West,Delivered,Bronze,456.64,8,2023-06-02,2023-05-02,3653.12
+ORD-1657,Bob,Home,Credit Card,South,Shipped,Bronze,118.54,7,2023-11-29,2023-04-08,829.7800000000001
+ORD-1658,Alice,Electronics,Credit Card,South,Shipped,Silver,37.52,5,2023-03-26,2023-05-28,187.60000000000002
+ORD-1659,Charlie,Beauty,Crypto,South,Delivered,Gold,135.26,2,2023-04-19,2023-10-20,270.52
+ORD-1660,Edward,Clothing,Debit Card,East,Delivered,Bronze,268.51,6,2023-01-31,2023-01-18,1611.06
+ORD-1661,Bob,Home,Crypto,North,Delivered,Silver,94.08,6,2023-08-17,2023-09-18,564.48
+ORD-1662,Alice,Clothing,Debit Card,West,Cancelled,Bronze,92.06,6,2023-08-28,2023-12-16,552.36
+ORD-1663,Charlie,Beauty,Debit Card,North,Delivered,Bronze,236.67,9,2023-12-29,2023-07-09,2130.0299999999997
+ORD-1664,Charlie,Beauty,Debit Card,North,Processing,Gold,26.3,8,2023-11-06,2023-12-15,210.4
+ORD-1665,Alice,Sports,PayPal,North,Cancelled,Gold,69.73,8,2023-05-21,2023-07-30,557.84
+ORD-1666,Edward,Electronics,Crypto,South,Shipped,Bronze,213.77,1,2023-06-05,2023-12-16,213.77
+ORD-1667,Alice,Sports,Debit Card,Central,Shipped,Silver,40.93,5,2023-10-26,2023-06-25,204.65
+ORD-1668,Bob,Home,Credit Card,South,Shipped,Gold,204.41,7,2023-12-11,2023-10-01,1430.87
+ORD-1669,Alice,Clothing,PayPal,South,Cancelled,Bronze,242.26,6,2023-04-09,2023-08-13,1453.56
+ORD-1670,Charlie,Home,Crypto,North,Processing,Gold,231.12,5,2023-02-16,2023-06-05,1155.6
+ORD-1671,Alice,Beauty,Debit Card,South,Delivered,Gold,435.9,8,2023-11-23,2023-04-25,3487.2
+ORD-1672,Edward,Sports,Credit Card,North,Delivered,Gold,269.73,3,2023-03-08,2023-07-06,809.19
+ORD-1673,Diana,Sports,Crypto,Central,Shipped,Bronze,239.31,6,2023-03-03,2023-12-09,1435.8600000000001
+ORD-1674,Alice,Sports,Crypto,West,Shipped,Silver,211.25,5,2023-04-19,2023-03-17,1056.25
+ORD-1675,Edward,Home,PayPal,North,Cancelled,Silver,410.64,8,2023-06-16,2023-10-14,3285.12
+ORD-1676,Edward,Beauty,Crypto,Central,Processing,Silver,448.58,4,2023-02-06,2023-03-19,1794.32
+ORD-1677,Charlie,Clothing,PayPal,West,Delivered,Gold,428.09,8,2023-04-29,2023-12-25,3424.72
+ORD-1678,Edward,Clothing,Debit Card,East,Cancelled,Bronze,340.04,2,2023-03-27,2023-08-07,680.08
+ORD-1679,Edward,Home,PayPal,North,Delivered,Gold,77.31,9,2023-02-21,2023-11-28,695.79
+ORD-1680,Edward,Sports,Credit Card,North,Shipped,Silver,145.67,9,2023-04-01,2023-01-27,1311.03
+ORD-1681,Edward,Electronics,PayPal,East,Delivered,Silver,32.57,6,2023-10-16,2023-03-13,195.42000000000002
+ORD-1682,Bob,Home,Credit Card,East,Processing,Bronze,466.1,4,2023-12-03,2024-01-01,1864.4
+ORD-1683,Bob,Home,PayPal,North,Processing,Gold,333.79,4,2023-10-25,2023-04-07,1335.16
+ORD-1684,Charlie,Beauty,Crypto,East,Shipped,Silver,375.72,6,2023-07-23,2023-11-21,2254.32
+ORD-1685,Alice,Clothing,Debit Card,South,Processing,Bronze,162.67,5,2023-08-26,2023-11-24,813.3499999999999
+ORD-1686,Edward,Home,Credit Card,West,Processing,Gold,424.37,6,2023-06-04,2023-03-08,2546.2200000000003
+ORD-1687,Alice,Home,PayPal,West,Cancelled,Gold,137.21,7,2023-08-28,2023-08-16,960.47
+ORD-1688,Alice,Sports,PayPal,West,Delivered,Silver,10.81,7,2023-05-16,2023-08-17,75.67
+ORD-1689,Charlie,Sports,PayPal,South,Shipped,Silver,194.44,9,2023-12-28,2023-12-16,1749.96
+ORD-1690,Edward,Electronics,Crypto,East,Shipped,Gold,289.67,8,2023-03-05,2023-12-07,2317.36
+ORD-1691,Edward,Beauty,Crypto,Central,Shipped,Gold,244.57,6,2023-05-03,2023-04-17,1467.42
+ORD-1692,Diana,Electronics,Credit Card,East,Shipped,Silver,432.42,6,2023-09-11,2023-08-07,2594.52
+ORD-1693,Alice,Sports,Credit Card,North,Shipped,Gold,61.65,5,2023-04-24,2023-07-15,308.25
+ORD-1694,Alice,Clothing,Crypto,West,Processing,Silver,281.37,1,2023-01-20,2023-06-13,281.37
+ORD-1695,Bob,Sports,Credit Card,East,Cancelled,Gold,261.36,9,2023-01-16,2023-07-30,2352.2400000000002
+ORD-1696,Diana,Beauty,Debit Card,Central,Shipped,Silver,147.88,9,2023-05-25,2023-09-30,1330.92
+ORD-1697,Bob,Sports,Debit Card,North,Cancelled,Bronze,412.89,9,2023-07-27,2023-07-17,3716.0099999999998
+ORD-1698,Bob,Beauty,Crypto,South,Cancelled,Silver,378.9,8,2023-01-19,2023-06-05,3031.2
+ORD-1699,Bob,Beauty,Credit Card,South,Processing,Silver,369.1,3,2023-06-15,2023-08-29,1107.3000000000002
+ORD-1700,Charlie,Beauty,PayPal,Central,Shipped,Bronze,439.33,1,2023-02-07,2023-04-02,439.33
+ORD-1701,Charlie,Beauty,Debit Card,North,Processing,Gold,364.16,8,2023-06-30,2023-01-15,2913.28
+ORD-1702,Bob,Beauty,Crypto,West,Shipped,Bronze,123.6,7,2023-12-15,2023-07-10,865.1999999999999
+ORD-1703,Diana,Clothing,Credit Card,East,Processing,Silver,355.73,5,2023-04-15,2023-08-06,1778.65
+ORD-1704,Alice,Electronics,Crypto,North,Cancelled,Gold,160.77,7,2023-04-10,2023-01-19,1125.39
+ORD-1705,Diana,Home,PayPal,South,Shipped,Bronze,128.67,4,2023-03-31,2023-09-27,514.68
+ORD-1706,Edward,Electronics,Debit Card,Central,Delivered,Gold,45.77,9,2023-10-27,2023-10-28,411.93
+ORD-1707,Charlie,Beauty,Crypto,Central,Cancelled,Gold,374.57,2,2023-11-28,2023-03-18,749.14
+ORD-1708,Alice,Clothing,Crypto,East,Delivered,Bronze,358.39,9,2023-03-20,2023-02-25,3225.5099999999998
+ORD-1709,Alice,Sports,Crypto,Central,Cancelled,Gold,124.9,9,2023-03-14,2023-05-12,1124.1000000000001
+ORD-1710,Edward,Clothing,PayPal,Central,Processing,Bronze,377.2,5,2023-06-25,2023-02-01,1886.0
+ORD-1711,Edward,Beauty,Crypto,North,Shipped,Silver,459.74,1,2023-04-06,2023-03-10,459.74
+ORD-1712,Bob,Clothing,PayPal,West,Cancelled,Gold,62.93,7,2023-12-11,2023-01-21,440.51
+ORD-1713,Charlie,Clothing,PayPal,East,Processing,Silver,123.99,4,2023-04-13,2023-12-21,495.96
+ORD-1714,Charlie,Beauty,PayPal,North,Shipped,Silver,377.63,9,2023-08-12,2023-05-22,3398.67
+ORD-1715,Diana,Clothing,Debit Card,West,Shipped,Gold,144.51,6,2023-01-06,2023-11-19,867.06
+ORD-1716,Bob,Home,Debit Card,North,Cancelled,Bronze,316.09,3,2023-05-02,2023-08-21,948.27
+ORD-1717,Bob,Home,Crypto,North,Shipped,Gold,49.77,6,2023-08-24,2023-09-15,298.62
+ORD-1718,Bob,Clothing,Crypto,Central,Cancelled,Silver,231.58,6,2023-04-26,2023-08-02,1389.48
+ORD-1719,Bob,Sports,Debit Card,West,Shipped,Silver,372.15,5,2023-06-12,2023-10-25,1860.75
+ORD-1720,Charlie,Beauty,Credit Card,East,Delivered,Bronze,346.39,2,2023-08-14,2023-08-23,692.78
+ORD-1721,Charlie,Home,Debit Card,East,Processing,Gold,409.39,2,2023-08-18,2023-09-02,818.78
+ORD-1722,Bob,Sports,PayPal,West,Delivered,Silver,439.95,7,2023-07-01,2023-03-15,3079.65
+ORD-1723,Diana,Clothing,Debit Card,Central,Cancelled,Silver,388.86,2,2023-09-06,2023-04-18,777.72
+ORD-1724,Alice,Sports,PayPal,South,Delivered,Silver,339.08,6,2023-11-14,2023-07-27,2034.48
+ORD-1725,Alice,Electronics,Crypto,North,Cancelled,Bronze,25.54,5,2023-07-29,2023-02-26,127.69999999999999
+ORD-1726,Diana,Home,Credit Card,Central,Shipped,Silver,272.13,4,2023-05-24,2023-11-30,1088.52
+ORD-1727,Bob,Clothing,Crypto,West,Shipped,Silver,28.47,7,2023-12-11,2023-02-27,199.29
+ORD-1728,Charlie,Beauty,PayPal,North,Cancelled,Gold,405.95,8,2023-04-06,2023-10-07,3247.6
+ORD-1729,Alice,Clothing,PayPal,East,Delivered,Gold,167.16,4,2023-12-12,2023-12-05,668.64
+ORD-1730,Edward,Beauty,PayPal,South,Shipped,Silver,285.59,1,2023-09-01,2023-02-04,285.59
+ORD-1731,Edward,Clothing,Credit Card,East,Processing,Silver,146.93,1,2023-03-27,2023-05-19,146.93
+ORD-1732,Diana,Sports,Debit Card,West,Shipped,Gold,393.43,1,2023-07-03,2023-03-03,393.43
+ORD-1733,Bob,Sports,Crypto,North,Processing,Bronze,444.39,1,2023-05-01,2023-04-19,444.39
+ORD-1734,Alice,Sports,Crypto,West,Delivered,Bronze,205.33,5,2023-11-28,2023-09-27,1026.65
+ORD-1735,Bob,Electronics,Debit Card,North,Processing,Bronze,432.83,4,2023-04-02,2023-01-14,1731.32
+ORD-1736,Alice,Beauty,Crypto,Central,Processing,Bronze,140.87,9,2023-03-11,2023-09-14,1267.83
+ORD-1737,Diana,Sports,Credit Card,South,Processing,Bronze,271.98,3,2023-05-13,2023-10-26,815.94
+ORD-1738,Diana,Electronics,Crypto,Central,Processing,Bronze,430.79,7,2023-10-06,2023-06-09,3015.53
+ORD-1739,Edward,Beauty,PayPal,Central,Shipped,Bronze,169.68,8,2023-05-17,2023-06-11,1357.44
+ORD-1740,Bob,Clothing,Debit Card,West,Processing,Bronze,477.48,6,2023-11-10,2023-02-10,2864.88
+ORD-1741,Edward,Electronics,Credit Card,South,Shipped,Gold,69.72,1,2023-07-06,2023-05-03,69.72
+ORD-1742,Bob,Home,Debit Card,North,Processing,Bronze,18.95,8,2023-08-09,2023-03-12,151.6
+ORD-1743,Edward,Electronics,Credit Card,North,Cancelled,Bronze,453.03,3,2023-02-15,2023-09-03,1359.09
+ORD-1744,Charlie,Electronics,PayPal,East,Delivered,Bronze,43.64,8,2023-10-05,2023-10-30,349.12
+ORD-1745,Charlie,Beauty,Debit Card,North,Processing,Silver,496.03,4,2023-07-11,2023-08-05,1984.12
+ORD-1746,Charlie,Clothing,Crypto,West,Cancelled,Gold,476.18,8,2023-01-08,2023-11-08,3809.44
+ORD-1747,Charlie,Home,Credit Card,Central,Processing,Gold,77.14,1,2023-10-03,2023-04-15,77.14
+ORD-1748,Alice,Sports,Debit Card,Central,Processing,Gold,273.42,3,2023-06-28,2023-03-01,820.26
+ORD-1749,Charlie,Sports,Crypto,Central,Processing,Bronze,100.61,6,2023-11-30,2023-12-02,603.66
+ORD-1750,Diana,Electronics,Debit Card,South,Cancelled,Bronze,219.8,9,2023-02-08,2023-11-24,1978.2
+ORD-1751,Diana,Beauty,Debit Card,North,Delivered,Silver,40.1,2,2023-10-20,2023-08-31,80.2
+ORD-1752,Alice,Beauty,Debit Card,West,Cancelled,Gold,119.72,1,2023-06-27,2023-08-23,119.72
+ORD-1753,Charlie,Sports,Credit Card,South,Delivered,Bronze,188.0,3,2023-06-11,2024-01-01,564.0
+ORD-1754,Charlie,Home,Crypto,East,Processing,Gold,224.94,4,2023-11-27,2023-04-06,899.76
+ORD-1755,Charlie,Clothing,PayPal,West,Shipped,Silver,488.97,5,2023-04-14,2023-10-10,2444.8500000000004
+ORD-1756,Edward,Home,Credit Card,West,Processing,Silver,405.85,3,2023-06-10,2023-04-23,1217.5500000000002
+ORD-1757,Bob,Clothing,Credit Card,West,Delivered,Silver,371.33,2,2023-10-14,2023-11-17,742.66
+ORD-1758,Edward,Sports,Credit Card,Central,Cancelled,Gold,273.15,2,2023-05-03,2023-06-21,546.3
+ORD-1759,Bob,Clothing,PayPal,West,Processing,Bronze,421.6,7,2023-02-23,2023-10-31,2951.2000000000003
+ORD-1760,Charlie,Beauty,Crypto,North,Cancelled,Bronze,176.27,9,2023-02-03,2023-08-10,1586.43
+ORD-1761,Charlie,Electronics,Crypto,West,Cancelled,Silver,357.36,2,2023-08-30,2023-08-14,714.72
+ORD-1762,Edward,Electronics,Crypto,Central,Cancelled,Bronze,496.95,7,2023-04-23,2023-06-14,3478.65
+ORD-1763,Edward,Sports,Debit Card,West,Processing,Silver,164.17,7,2023-11-14,2023-01-20,1149.1899999999998
+ORD-1764,Bob,Beauty,Debit Card,East,Cancelled,Gold,340.27,7,2023-01-23,2023-10-09,2381.89
+ORD-1765,Diana,Home,Debit Card,East,Cancelled,Silver,423.71,3,2023-02-15,2023-03-02,1271.1299999999999
+ORD-1766,Bob,Beauty,PayPal,Central,Processing,Gold,458.75,7,2023-11-08,2023-03-07,3211.25
+ORD-1767,Edward,Electronics,Debit Card,North,Cancelled,Silver,361.79,1,2023-05-15,2024-01-02,361.79
+ORD-1768,Edward,Electronics,PayPal,North,Processing,Bronze,148.97,1,2023-04-28,2023-11-27,148.97
+ORD-1769,Alice,Beauty,Crypto,South,Delivered,Bronze,169.88,5,2023-07-08,2023-09-03,849.4
+ORD-1770,Edward,Beauty,Debit Card,Central,Delivered,Silver,20.17,2,2023-05-11,2023-04-04,40.34
+ORD-1771,Alice,Electronics,Debit Card,West,Delivered,Bronze,382.83,9,2023-07-31,2023-03-17,3445.47
+ORD-1772,Diana,Home,Credit Card,Central,Cancelled,Bronze,30.94,7,2023-04-23,2023-11-26,216.58
+ORD-1773,Bob,Sports,PayPal,South,Shipped,Bronze,433.68,4,2023-02-13,2023-02-03,1734.72
+ORD-1774,Bob,Sports,Crypto,Central,Shipped,Gold,68.14,4,2023-05-08,2023-12-29,272.56
+ORD-1775,Alice,Beauty,Credit Card,Central,Cancelled,Bronze,94.22,2,2023-12-30,2023-10-19,188.44
+ORD-1776,Bob,Sports,Credit Card,South,Shipped,Gold,243.5,5,2023-06-07,2023-03-31,1217.5
+ORD-1777,Edward,Electronics,Crypto,North,Processing,Silver,371.56,4,2023-09-30,2023-08-26,1486.24
+ORD-1778,Charlie,Electronics,Credit Card,West,Shipped,Bronze,78.11,1,2023-11-11,2023-08-27,78.11
+ORD-1779,Alice,Beauty,PayPal,South,Cancelled,Bronze,225.63,8,2023-12-21,2023-11-13,1805.04
+ORD-1780,Bob,Beauty,PayPal,East,Cancelled,Bronze,246.6,3,2023-12-06,2024-01-04,739.8
+ORD-1781,Alice,Beauty,Debit Card,North,Processing,Silver,114.02,6,2023-02-14,2023-09-26,684.12
+ORD-1782,Alice,Home,Credit Card,East,Delivered,Gold,66.62,4,2023-04-18,2023-10-18,266.48
+ORD-1783,Charlie,Sports,Debit Card,North,Cancelled,Gold,419.85,9,2023-08-07,2023-11-27,3778.65
+ORD-1784,Edward,Beauty,Credit Card,West,Processing,Bronze,256.21,7,2023-11-14,2023-09-30,1793.4699999999998
+ORD-1785,Alice,Clothing,PayPal,West,Shipped,Silver,17.05,9,2023-11-11,2023-07-09,153.45000000000002
+ORD-1786,Bob,Clothing,PayPal,Central,Shipped,Silver,403.46,3,2023-06-26,2023-05-15,1210.3799999999999
+ORD-1787,Diana,Electronics,PayPal,East,Processing,Silver,490.59,1,2023-08-16,2023-10-22,490.59
+ORD-1788,Alice,Sports,Credit Card,North,Processing,Silver,306.9,5,2023-07-10,2023-10-08,1534.5
+ORD-1789,Alice,Beauty,PayPal,West,Cancelled,Silver,256.82,3,2023-06-09,2023-11-20,770.46
+ORD-1790,Charlie,Clothing,Credit Card,South,Shipped,Gold,440.42,6,2023-09-24,2023-12-21,2642.52
+ORD-1791,Edward,Sports,Debit Card,West,Processing,Gold,476.73,8,2023-12-24,2023-07-03,3813.84
+ORD-1792,Diana,Electronics,Credit Card,South,Shipped,Gold,379.72,4,2023-11-22,2023-10-21,1518.88
+ORD-1793,Bob,Home,Debit Card,North,Processing,Bronze,228.27,5,2023-07-09,2023-06-16,1141.3500000000001
+ORD-1794,Diana,Sports,Credit Card,West,Shipped,Silver,300.19,5,2023-06-24,2023-10-02,1500.95
+ORD-1795,Bob,Sports,Debit Card,West,Delivered,Bronze,353.46,4,2023-10-17,2023-04-10,1413.84
+ORD-1796,Edward,Home,PayPal,North,Cancelled,Silver,105.19,4,2023-12-23,2023-09-23,420.76
+ORD-1797,Bob,Sports,Debit Card,West,Shipped,Gold,229.13,4,2023-05-25,2024-01-04,916.52
+ORD-1798,Charlie,Electronics,PayPal,South,Delivered,Bronze,416.61,4,2023-08-20,2023-12-23,1666.44
+ORD-1799,Charlie,Electronics,PayPal,West,Shipped,Gold,330.82,4,2023-12-26,2023-10-19,1323.28
+ORD-1800,Charlie,Home,Debit Card,East,Shipped,Silver,211.49,5,2023-07-23,2023-03-28,1057.45
+ORD-1801,Charlie,Beauty,Credit Card,Central,Delivered,Silver,335.05,2,2023-08-01,2023-08-17,670.1
+ORD-1802,Diana,Clothing,Credit Card,South,Shipped,Silver,67.93,2,2023-02-09,2023-08-15,135.86
+ORD-1803,Edward,Beauty,Crypto,East,Shipped,Gold,206.73,9,2023-10-02,2023-05-02,1860.57
+ORD-1804,Bob,Sports,Credit Card,North,Cancelled,Silver,398.63,2,2023-11-19,2023-07-15,797.26
+ORD-1805,Bob,Clothing,Crypto,South,Delivered,Gold,118.05,6,2023-03-23,2023-03-24,708.3
+ORD-1806,Charlie,Home,Credit Card,Central,Delivered,Bronze,101.12,2,2023-06-30,2023-03-23,202.24
+ORD-1807,Charlie,Home,Credit Card,Central,Processing,Silver,475.9,5,2023-11-16,2023-05-31,2379.5
+ORD-1808,Alice,Clothing,PayPal,North,Shipped,Silver,112.85,4,2023-03-24,2023-04-21,451.4
+ORD-1809,Edward,Electronics,Crypto,North,Cancelled,Silver,137.85,7,2023-10-30,2023-10-02,964.9499999999999
+ORD-1810,Diana,Clothing,Credit Card,South,Shipped,Bronze,485.11,7,2023-09-19,2023-09-05,3395.77
+ORD-1811,Bob,Sports,Crypto,West,Shipped,Silver,370.01,6,2023-09-29,2023-03-18,2220.06
+ORD-1812,Alice,Electronics,PayPal,North,Processing,Gold,352.8,5,2023-07-19,2023-12-27,1764.0
+ORD-1813,Alice,Home,PayPal,West,Shipped,Gold,427.93,1,2023-08-28,2023-12-24,427.93
+ORD-1814,Bob,Clothing,Crypto,East,Cancelled,Silver,66.75,3,2023-06-29,2023-01-30,200.25
+ORD-1815,Diana,Beauty,PayPal,Central,Cancelled,Silver,355.92,9,2023-06-20,2023-08-02,3203.28
+ORD-1816,Alice,Beauty,Debit Card,West,Processing,Bronze,256.81,1,2023-10-22,2023-04-06,256.81
+ORD-1817,Alice,Sports,Debit Card,Central,Shipped,Bronze,416.28,5,2023-06-26,2023-05-09,2081.3999999999996
+ORD-1818,Edward,Beauty,PayPal,West,Cancelled,Bronze,258.99,2,2023-08-25,2023-03-18,517.98
+ORD-1819,Diana,Clothing,Debit Card,East,Shipped,Silver,313.92,4,2023-05-18,2023-05-07,1255.68
+ORD-1820,Alice,Clothing,Credit Card,North,Shipped,Bronze,244.09,1,2023-11-23,2023-11-09,244.09
+ORD-1821,Diana,Beauty,Crypto,East,Shipped,Bronze,244.3,3,2023-11-07,2023-07-07,732.9000000000001
+ORD-1822,Bob,Clothing,Credit Card,North,Processing,Gold,386.31,7,2023-05-09,2023-07-10,2704.17
+ORD-1823,Charlie,Sports,Crypto,North,Shipped,Bronze,318.0,3,2023-02-18,2023-07-21,954.0
+ORD-1824,Alice,Electronics,PayPal,Central,Cancelled,Gold,320.3,4,2023-06-13,2023-03-23,1281.2
+ORD-1825,Edward,Sports,Credit Card,East,Shipped,Gold,230.64,2,2023-10-04,2023-12-18,461.28
+ORD-1826,Bob,Sports,PayPal,West,Cancelled,Bronze,270.24,3,2023-10-20,2023-07-09,810.72
+ORD-1827,Diana,Clothing,PayPal,East,Shipped,Gold,375.4,9,2023-04-26,2023-12-14,3378.6
+ORD-1828,Bob,Electronics,Crypto,Central,Cancelled,Silver,414.71,3,2023-01-24,2023-09-14,1244.1299999999999
+ORD-1829,Alice,Clothing,Crypto,North,Cancelled,Silver,351.32,5,2023-11-07,2023-01-17,1756.6
+ORD-1830,Diana,Home,Crypto,Central,Shipped,Bronze,462.8,2,2023-01-25,2023-10-30,925.6
+ORD-1831,Charlie,Clothing,Credit Card,South,Shipped,Silver,411.96,4,2023-05-07,2023-03-21,1647.84
+ORD-1832,Bob,Clothing,Debit Card,South,Cancelled,Gold,285.31,7,2023-08-22,2023-02-24,1997.17
+ORD-1833,Alice,Clothing,Crypto,West,Delivered,Silver,338.99,7,2023-07-28,2023-10-06,2372.9300000000003
+ORD-1834,Edward,Electronics,Crypto,Central,Processing,Bronze,463.89,3,2023-04-03,2023-06-02,1391.67
+ORD-1835,Diana,Clothing,Credit Card,West,Delivered,Bronze,313.39,5,2023-04-04,2023-08-11,1566.9499999999998
+ORD-1836,Bob,Electronics,Crypto,West,Delivered,Gold,414.16,1,2023-11-23,2023-05-06,414.16
+ORD-1837,Bob,Beauty,Credit Card,South,Shipped,Bronze,347.52,1,2023-08-13,2023-08-03,347.52
+ORD-1838,Charlie,Home,PayPal,West,Processing,Silver,280.45,5,2023-10-07,2023-10-11,1402.25
+ORD-1839,Charlie,Electronics,Crypto,South,Delivered,Bronze,128.5,9,2023-01-11,2023-01-30,1156.5
+ORD-1840,Edward,Beauty,Crypto,North,Shipped,Gold,218.74,1,2023-11-25,2023-06-26,218.74
+ORD-1841,Edward,Electronics,PayPal,Central,Delivered,Bronze,484.19,1,2023-01-12,2023-06-09,484.19
+ORD-1842,Alice,Electronics,PayPal,West,Delivered,Silver,332.31,4,2023-02-04,2023-08-30,1329.24
+ORD-1843,Alice,Home,PayPal,South,Shipped,Gold,286.55,4,2023-08-16,2023-03-27,1146.2
+ORD-1844,Edward,Sports,Crypto,East,Shipped,Silver,467.15,2,2023-08-08,2023-12-26,934.3
+ORD-1845,Edward,Sports,Debit Card,West,Shipped,Gold,297.39,9,2023-05-21,2023-10-04,2676.5099999999998
+ORD-1846,Diana,Electronics,Debit Card,North,Processing,Bronze,267.78,9,2023-01-23,2023-03-13,2410.0199999999995
+ORD-1847,Charlie,Clothing,Debit Card,North,Delivered,Gold,382.06,2,2023-03-24,2023-02-17,764.12
+ORD-1848,Alice,Beauty,Crypto,East,Shipped,Gold,359.21,9,2023-08-17,2023-03-06,3232.89
+ORD-1849,Charlie,Clothing,PayPal,South,Cancelled,Bronze,104.65,6,2023-12-10,2023-05-07,627.9000000000001
+ORD-1850,Charlie,Clothing,Crypto,West,Delivered,Silver,240.94,8,2023-03-21,2023-12-19,1927.52
+ORD-1851,Edward,Electronics,PayPal,South,Cancelled,Bronze,241.53,4,2023-12-19,2023-07-19,966.12
+ORD-1852,Diana,Electronics,Crypto,North,Processing,Gold,195.33,2,2023-10-17,2023-11-30,390.66
+ORD-1853,Bob,Electronics,Crypto,South,Shipped,Bronze,263.47,2,2023-11-27,2023-11-23,526.94
+ORD-1854,Diana,Electronics,PayPal,North,Cancelled,Gold,212.42,9,2023-06-08,2023-04-25,1911.78
+ORD-1855,Diana,Sports,Debit Card,South,Processing,Bronze,107.68,1,2023-05-08,2023-09-19,107.68
+ORD-1856,Charlie,Electronics,PayPal,East,Shipped,Bronze,212.06,7,2023-07-09,2023-04-03,1484.42
+ORD-1857,Diana,Sports,Credit Card,Central,Cancelled,Silver,45.42,3,2023-01-31,2023-07-21,136.26
+ORD-1858,Alice,Sports,Credit Card,East,Cancelled,Gold,292.14,3,2023-12-25,2023-10-13,876.42
+ORD-1859,Charlie,Electronics,PayPal,East,Processing,Silver,428.29,2,2023-01-15,2023-07-23,856.58
+ORD-1860,Alice,Home,Crypto,Central,Shipped,Gold,365.39,6,2023-11-09,2023-04-13,2192.34
+ORD-1861,Bob,Beauty,Credit Card,Central,Shipped,Bronze,186.59,2,2023-03-16,2023-01-31,373.18
+ORD-1862,Charlie,Clothing,Credit Card,West,Cancelled,Gold,52.66,4,2023-02-03,2023-04-03,210.64
+ORD-1863,Bob,Sports,Crypto,West,Cancelled,Silver,109.05,9,2023-12-25,2023-05-30,981.4499999999999
+ORD-1864,Charlie,Beauty,Crypto,East,Cancelled,Silver,277.29,9,2023-07-15,2023-07-05,2495.61
+ORD-1865,Edward,Home,Debit Card,East,Shipped,Silver,111.46,6,2023-11-27,2023-09-18,668.76
+ORD-1866,Diana,Clothing,Crypto,North,Processing,Gold,276.55,4,2023-01-29,2023-07-12,1106.2
+ORD-1867,Edward,Clothing,PayPal,North,Processing,Silver,123.48,7,2023-07-13,2023-09-01,864.36
+ORD-1868,Bob,Sports,PayPal,West,Shipped,Silver,425.97,1,2023-01-16,2023-12-29,425.97
+ORD-1869,Diana,Electronics,Debit Card,West,Delivered,Silver,204.66,4,2023-03-18,2023-07-19,818.64
+ORD-1870,Charlie,Home,Credit Card,North,Processing,Bronze,130.32,5,2023-10-20,2023-10-28,651.5999999999999
+ORD-1871,Diana,Sports,Credit Card,North,Cancelled,Bronze,408.04,8,2023-03-22,2023-06-18,3264.32
+ORD-1872,Alice,Home,Crypto,South,Delivered,Gold,177.99,2,2023-05-04,2023-11-07,355.98
+ORD-1873,Diana,Electronics,PayPal,South,Delivered,Gold,64.63,5,2023-01-19,2023-10-02,323.15
+ORD-1874,Alice,Electronics,Credit Card,North,Processing,Silver,289.5,6,2023-04-12,2023-01-12,1737.0
+ORD-1875,Diana,Sports,Debit Card,South,Delivered,Bronze,294.97,5,2023-03-18,2023-02-11,1474.8500000000001
+ORD-1876,Alice,Electronics,Debit Card,Central,Delivered,Silver,360.2,9,2023-08-17,2023-04-28,3241.7999999999997
+ORD-1877,Bob,Beauty,PayPal,West,Processing,Silver,127.71,1,2023-10-24,2023-12-09,127.71
+ORD-1878,Edward,Clothing,Debit Card,West,Processing,Bronze,227.45,3,2023-07-22,2023-03-01,682.3499999999999
+ORD-1879,Charlie,Sports,Debit Card,North,Delivered,Bronze,148.36,2,2023-03-02,2023-12-29,296.72
+ORD-1880,Diana,Home,PayPal,East,Cancelled,Bronze,49.67,3,2023-01-26,2023-05-22,149.01
+ORD-1881,Edward,Beauty,Crypto,North,Shipped,Gold,439.54,9,2023-03-12,2023-04-16,3955.86
+ORD-1882,Charlie,Sports,Crypto,South,Delivered,Gold,367.15,9,2023-04-13,2023-12-04,3304.35
+ORD-1883,Charlie,Electronics,Debit Card,East,Delivered,Silver,157.72,2,2023-11-22,2023-06-30,315.44
+ORD-1884,Alice,Electronics,Crypto,South,Cancelled,Gold,303.69,3,2023-12-29,2023-06-22,911.0699999999999
+ORD-1885,Bob,Electronics,Crypto,Central,Delivered,Bronze,108.62,4,2023-06-06,2023-12-09,434.48
+ORD-1886,Bob,Electronics,Debit Card,South,Delivered,Bronze,446.22,9,2023-12-29,2023-10-17,4015.9800000000005
+ORD-1887,Edward,Home,Crypto,Central,Shipped,Gold,66.3,3,2023-12-25,2023-09-22,198.89999999999998
+ORD-1888,Bob,Beauty,Debit Card,Central,Shipped,Silver,11.88,7,2023-07-13,2023-08-15,83.16000000000001
+ORD-1889,Diana,Clothing,Credit Card,South,Shipped,Silver,255.98,3,2023-10-02,2023-07-22,767.9399999999999
+ORD-1890,Bob,Home,PayPal,South,Processing,Gold,295.73,7,2023-11-20,2023-08-03,2070.11
+ORD-1891,Edward,Home,PayPal,Central,Processing,Silver,293.69,7,2023-07-05,2023-10-18,2055.83
+ORD-1892,Bob,Clothing,Crypto,East,Shipped,Silver,36.71,9,2023-11-22,2023-07-03,330.39
+ORD-1893,Diana,Clothing,Crypto,Central,Shipped,Silver,163.88,2,2023-04-23,2023-09-11,327.76
+ORD-1894,Alice,Electronics,Crypto,West,Processing,Bronze,254.61,6,2023-11-09,2023-08-23,1527.66
+ORD-1895,Edward,Home,PayPal,Central,Cancelled,Bronze,116.12,9,2023-06-14,2023-01-27,1045.08
+ORD-1896,Alice,Sports,Credit Card,East,Delivered,Gold,437.59,2,2023-03-02,2023-02-21,875.18
+ORD-1897,Alice,Clothing,Credit Card,West,Delivered,Bronze,52.68,2,2023-04-02,2023-04-23,105.36
+ORD-1898,Alice,Clothing,PayPal,North,Shipped,Silver,248.82,5,2023-10-13,2023-10-27,1244.1
+ORD-1899,Charlie,Beauty,Credit Card,North,Cancelled,Bronze,348.79,8,2023-06-02,2023-01-10,2790.32
+ORD-1900,Charlie,Sports,PayPal,East,Processing,Gold,138.26,9,2023-08-13,2023-02-11,1244.34
+ORD-1901,Alice,Sports,Credit Card,Central,Shipped,Bronze,315.88,2,2023-05-07,2023-06-22,631.76
+ORD-1902,Edward,Clothing,Debit Card,South,Cancelled,Silver,416.4,5,2023-07-12,2023-12-26,2082.0
+ORD-1903,Diana,Electronics,Debit Card,East,Cancelled,Silver,103.27,7,2023-04-25,2023-10-14,722.89
+ORD-1904,Diana,Beauty,PayPal,West,Cancelled,Gold,459.44,6,2023-09-19,2023-07-26,2756.64
+ORD-1905,Bob,Sports,Credit Card,West,Processing,Bronze,281.24,6,2023-01-18,2023-11-25,1687.44
+ORD-1906,Edward,Clothing,Crypto,North,Processing,Bronze,156.62,7,2023-01-10,2023-11-13,1096.3400000000001
+ORD-1907,Charlie,Sports,Credit Card,West,Delivered,Bronze,221.12,3,2023-04-02,2023-10-04,663.36
+ORD-1908,Alice,Beauty,Debit Card,East,Delivered,Silver,162.97,3,2023-05-19,2023-09-05,488.90999999999997
+ORD-1909,Bob,Beauty,Debit Card,West,Cancelled,Gold,365.3,9,2023-11-29,2023-11-27,3287.7000000000003
+ORD-1910,Diana,Home,Credit Card,East,Cancelled,Bronze,400.19,8,2023-12-23,2023-02-20,3201.52
+ORD-1911,Charlie,Clothing,Credit Card,South,Processing,Silver,418.14,5,2023-12-06,2023-09-10,2090.7
+ORD-1912,Charlie,Beauty,Crypto,North,Delivered,Silver,493.03,6,2023-02-21,2023-03-24,2958.18
+ORD-1913,Alice,Home,Crypto,West,Cancelled,Silver,397.73,1,2023-07-14,2023-04-24,397.73
+ORD-1914,Diana,Home,Credit Card,East,Delivered,Bronze,304.68,1,2023-07-25,2023-01-17,304.68
+ORD-1915,Edward,Sports,Credit Card,Central,Delivered,Bronze,176.22,4,2023-10-14,2024-01-04,704.88
+ORD-1916,Charlie,Sports,Credit Card,North,Cancelled,Bronze,276.85,2,2023-04-03,2023-04-04,553.7
+ORD-1917,Alice,Home,Credit Card,South,Processing,Bronze,30.12,7,2023-11-05,2023-12-12,210.84
+ORD-1918,Edward,Sports,PayPal,East,Cancelled,Bronze,374.96,2,2023-05-25,2023-12-18,749.92
+ORD-1919,Diana,Beauty,Credit Card,South,Cancelled,Bronze,228.52,2,2023-03-27,2023-10-11,457.04
+ORD-1920,Charlie,Electronics,Crypto,South,Delivered,Bronze,19.81,5,2023-06-02,2023-08-13,99.05
+ORD-1921,Edward,Beauty,Debit Card,West,Cancelled,Bronze,40.63,4,2023-01-02,2023-03-18,162.52
+ORD-1922,Edward,Home,PayPal,West,Processing,Bronze,199.86,8,2023-12-08,2023-08-26,1598.88
+ORD-1923,Edward,Home,Credit Card,East,Cancelled,Silver,295.88,4,2023-09-17,2023-09-21,1183.52
+ORD-1924,Charlie,Beauty,Debit Card,Central,Processing,Bronze,237.46,6,2023-06-13,2023-04-27,1424.76
+ORD-1925,Charlie,Sports,PayPal,East,Processing,Gold,313.41,5,2023-01-06,2023-02-19,1567.0500000000002
+ORD-1926,Bob,Sports,Debit Card,Central,Delivered,Silver,245.34,2,2023-05-29,2023-10-05,490.68
+ORD-1927,Diana,Home,Credit Card,South,Shipped,Bronze,334.23,8,2023-07-24,2023-02-16,2673.84
+ORD-1928,Alice,Clothing,Credit Card,North,Shipped,Gold,117.37,2,2023-04-28,2023-07-31,234.74
+ORD-1929,Edward,Sports,Crypto,East,Delivered,Bronze,65.29,9,2023-03-30,2023-12-19,587.61
+ORD-1930,Bob,Beauty,Credit Card,East,Cancelled,Gold,302.25,9,2023-06-03,2023-04-17,2720.25
+ORD-1931,Alice,Sports,Credit Card,Central,Delivered,Gold,247.5,3,2023-06-16,2023-05-08,742.5
+ORD-1932,Bob,Beauty,PayPal,South,Processing,Gold,23.17,4,2023-06-10,2023-01-14,92.68
+ORD-1933,Charlie,Home,Crypto,South,Shipped,Gold,196.44,8,2023-09-27,2023-11-29,1571.52
+ORD-1934,Edward,Sports,PayPal,Central,Delivered,Silver,62.0,9,2023-02-25,2023-07-10,558.0
+ORD-1935,Alice,Beauty,Debit Card,South,Cancelled,Silver,270.36,3,2023-08-16,2023-02-04,811.08
+ORD-1936,Alice,Home,Credit Card,West,Delivered,Gold,203.93,5,2023-12-03,2023-06-09,1019.6500000000001
+ORD-1937,Alice,Clothing,Debit Card,North,Shipped,Bronze,310.44,8,2023-05-29,2023-03-05,2483.52
+ORD-1938,Alice,Beauty,PayPal,East,Delivered,Gold,404.75,3,2023-02-15,2023-09-10,1214.25
+ORD-1939,Alice,Clothing,Credit Card,North,Delivered,Silver,156.84,7,2023-05-24,2023-10-01,1097.88
+ORD-1940,Bob,Clothing,Credit Card,East,Shipped,Bronze,481.43,8,2023-08-26,2023-08-09,3851.44
+ORD-1941,Edward,Electronics,PayPal,West,Processing,Silver,272.46,3,2023-09-29,2023-01-06,817.3799999999999
+ORD-1942,Charlie,Sports,PayPal,South,Processing,Silver,312.96,2,2023-04-30,2023-01-28,625.92
+ORD-1943,Charlie,Beauty,PayPal,Central,Shipped,Bronze,343.53,7,2023-12-06,2023-07-29,2404.71
+ORD-1944,Charlie,Clothing,PayPal,West,Delivered,Gold,336.7,9,2023-08-08,2023-11-20,3030.2999999999997
+ORD-1945,Charlie,Electronics,PayPal,North,Shipped,Gold,260.38,1,2023-01-08,2023-07-22,260.38
+ORD-1946,Bob,Home,Credit Card,Central,Processing,Gold,220.09,3,2023-12-10,2023-12-26,660.27
+ORD-1947,Diana,Beauty,PayPal,South,Cancelled,Gold,36.35,5,2023-10-02,2023-04-28,181.75
+ORD-1948,Edward,Clothing,Credit Card,West,Delivered,Bronze,20.82,3,2023-12-19,2023-10-11,62.46
+ORD-1949,Alice,Sports,Credit Card,Central,Processing,Bronze,185.4,1,2023-03-07,2023-06-08,185.4
+ORD-1950,Diana,Electronics,PayPal,West,Delivered,Bronze,173.49,7,2023-03-20,2023-06-18,1214.43
+ORD-1951,Charlie,Clothing,PayPal,West,Shipped,Silver,199.97,7,2023-03-27,2023-08-14,1399.79
+ORD-1952,Diana,Sports,Crypto,South,Cancelled,Bronze,77.8,8,2023-05-04,2023-04-05,622.4
+ORD-1953,Edward,Clothing,Credit Card,East,Shipped,Gold,371.7,5,2023-07-21,2023-06-20,1858.5
+ORD-1954,Alice,Beauty,PayPal,Central,Cancelled,Silver,429.91,5,2023-05-30,2023-07-30,2149.55
+ORD-1955,Alice,Beauty,PayPal,South,Delivered,Gold,469.97,5,2023-02-15,2023-10-13,2349.8500000000004
+ORD-1956,Edward,Beauty,PayPal,West,Delivered,Gold,251.26,1,2023-04-23,2023-03-10,251.26
+ORD-1957,Edward,Electronics,Crypto,South,Shipped,Bronze,353.42,5,2023-04-01,2023-01-08,1767.1000000000001
+ORD-1958,Charlie,Beauty,Crypto,East,Cancelled,Bronze,429.22,6,2023-05-21,2023-06-10,2575.32
+ORD-1959,Alice,Sports,Debit Card,Central,Cancelled,Gold,214.96,1,2023-10-16,2023-09-10,214.96
+ORD-1960,Diana,Clothing,Credit Card,East,Delivered,Gold,161.61,7,2023-08-06,2023-09-18,1131.27
+ORD-1961,Bob,Home,Debit Card,North,Shipped,Silver,469.0,1,2023-03-18,2023-08-27,469.0
+ORD-1962,Bob,Sports,PayPal,Central,Cancelled,Bronze,262.68,2,2023-11-30,2023-11-06,525.36
+ORD-1963,Edward,Sports,Crypto,East,Delivered,Silver,253.65,2,2023-06-01,2023-03-19,507.3
+ORD-1964,Charlie,Beauty,Crypto,West,Processing,Silver,97.42,5,2023-11-19,2023-07-10,487.1
+ORD-1965,Bob,Electronics,Debit Card,Central,Shipped,Silver,63.0,7,2023-08-27,2023-03-07,441.0
+ORD-1966,Alice,Clothing,Crypto,Central,Processing,Gold,422.63,1,2023-04-25,2023-12-07,422.63
+ORD-1967,Edward,Electronics,PayPal,South,Shipped,Silver,310.93,1,2023-11-15,2023-06-17,310.93
+ORD-1968,Diana,Clothing,Crypto,West,Delivered,Silver,169.65,1,2023-04-04,2023-03-01,169.65
+ORD-1969,Edward,Clothing,Debit Card,North,Cancelled,Gold,103.95,6,2023-02-17,2023-04-25,623.7
+ORD-1970,Diana,Electronics,PayPal,East,Cancelled,Bronze,282.19,2,2023-07-10,2023-08-10,564.38
+ORD-1971,Edward,Sports,Debit Card,South,Cancelled,Bronze,296.12,1,2023-01-12,2023-09-01,296.12
+ORD-1972,Edward,Clothing,Crypto,East,Shipped,Silver,111.43,6,2023-06-05,2023-01-25,668.58
+ORD-1973,Edward,Electronics,Debit Card,North,Delivered,Gold,427.19,2,2023-06-21,2023-05-25,854.38
+ORD-1974,Diana,Clothing,Debit Card,North,Processing,Bronze,51.29,6,2023-10-23,2023-09-26,307.74
+ORD-1975,Diana,Home,Credit Card,Central,Delivered,Silver,184.49,8,2023-06-26,2023-05-23,1475.92
+ORD-1976,Edward,Sports,Crypto,North,Processing,Silver,343.39,2,2023-12-07,2023-03-15,686.78
+ORD-1977,Bob,Beauty,Crypto,East,Shipped,Gold,144.32,9,2023-02-26,2023-05-02,1298.8799999999999
+ORD-1978,Charlie,Clothing,Debit Card,West,Shipped,Silver,415.56,8,2023-12-09,2023-07-21,3324.48
+ORD-1979,Charlie,Home,Credit Card,West,Processing,Bronze,372.54,1,2023-12-06,2023-07-28,372.54
+ORD-1980,Charlie,Beauty,Crypto,Central,Processing,Gold,396.62,7,2023-07-22,2023-08-06,2776.34
+ORD-1981,Diana,Beauty,PayPal,East,Processing,Bronze,68.36,6,2023-07-04,2023-03-01,410.15999999999997
+ORD-1982,Diana,Clothing,Debit Card,East,Delivered,Bronze,78.87,6,2023-05-01,2023-10-18,473.22
+ORD-1983,Bob,Electronics,Crypto,North,Processing,Bronze,150.37,6,2023-08-14,2023-10-24,902.22
+ORD-1984,Charlie,Clothing,PayPal,East,Shipped,Silver,263.86,6,2023-07-21,2023-06-28,1583.16
+ORD-1985,Charlie,Home,Crypto,South,Shipped,Silver,376.53,7,2023-11-26,2023-12-17,2635.71
+ORD-1986,Edward,Beauty,PayPal,North,Cancelled,Bronze,419.9,3,2023-12-29,2023-05-12,1259.6999999999998
+ORD-1987,Diana,Clothing,Debit Card,South,Processing,Bronze,355.12,6,2023-12-22,2023-11-25,2130.7200000000003
+ORD-1988,Charlie,Electronics,Crypto,Central,Delivered,Gold,465.01,3,2023-08-04,2023-10-23,1395.03
+ORD-1989,Bob,Clothing,Crypto,West,Delivered,Gold,371.98,7,2023-02-12,2023-10-19,2603.86
+ORD-1990,Bob,Sports,Credit Card,Central,Delivered,Silver,160.07,7,2023-01-23,2023-08-18,1120.49
+ORD-1991,Charlie,Electronics,Debit Card,West,Cancelled,Silver,139.89,8,2023-06-04,2023-03-09,1119.12
+ORD-1992,Diana,Home,PayPal,Central,Shipped,Gold,351.13,2,2023-07-05,2023-02-21,702.26
+ORD-1993,Bob,Beauty,Crypto,East,Delivered,Bronze,104.51,9,2023-09-06,2023-07-25,940.59
+ORD-1994,Edward,Clothing,Crypto,South,Shipped,Silver,55.43,5,2023-08-25,2023-12-07,277.15
+ORD-1995,Bob,Electronics,PayPal,West,Cancelled,Bronze,270.79,9,2023-10-20,2023-03-05,2437.11
+ORD-1996,Alice,Sports,Debit Card,North,Processing,Gold,412.6,5,2023-05-14,2023-09-18,2063.0
+ORD-1997,Alice,Electronics,Credit Card,South,Processing,Silver,59.68,7,2023-11-17,2023-03-10,417.76
+ORD-1998,Diana,Sports,Credit Card,North,Processing,Silver,398.03,9,2023-01-22,2023-08-31,3582.2699999999995
+ORD-1999,Charlie,Home,Crypto,South,Delivered,Gold,407.67,4,2023-12-27,2023-10-20,1630.68
